@@ -1,0 +1,2918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>zxcv Package Tracker</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPCEtLSBib3R0b20gZmFjZSAtLT4KICA8cG9seWdvbiBwb2ludHM9IjE2LDI4IDIsMjAgMiwxNCAxNiwyMiIgZmlsbD0iIzdhNDUyMCIvPgogIDwhLS0gcmlnaHQgZmFjZSAtLT4KICA8cG9seWdvbiBwb2ludHM9IjE2LDI4IDMwLDIwIDMwLDE0IDE2LDIyIiBmaWxsPSIjYTA1ODFlIi8+CiAgPCEtLSB0b3AgZmFjZSAtLT4KICA8cG9seWdvbiBwb2ludHM9IjE2LDQgMiwxMiAxNiwyMCAzMCwxMiIgZmlsbD0iI2M5N2IyZSIvPgogIDwhLS0gdGFwZSBzdHJpcCBvbiB0b3AgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxNiw0IDEzLDUuNSAxMywxMSAxNiwxMi41IDE5LDExIDE5LDUuNSIgZmlsbD0iI2U4YWE1NSIvPgogIDwhLS0gbGVmdCB0YXBlIGVkZ2UgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxMyw1LjUgMiwxMiAyLDE0IDEzLDcuNSIgZmlsbD0iI2Q0OTA0YSIgb3BhY2l0eT0iMC42Ii8+CiAgPCEtLSByaWdodCB0YXBlIGVkZ2UgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxOSw1LjUgMzAsMTIgMzAsMTQgMTksNy41IiBmaWxsPSIjZDQ5MDRhIiBvcGFjaXR5PSIwLjYiLz4KICA8IS0tIGxlZnQgZmFjZSBoaWdobGlnaHQgbGluZSAtLT4KICA8bGluZSB4MT0iMiIgeTE9IjEyIiB4Mj0iMiIgeTI9IjIwIiBzdHJva2U9IiM1YzMyMTAiIHN0cm9rZS13aWR0aD0iMC41Ii8+CiAgPCEtLSByaWdodCBmYWNlIGhpZ2hsaWdodCBsaW5lIC0tPgogIDxsaW5lIHgxPSIzMCIgeTE9IjEyIiB4Mj0iMzAiIHkyPSIyMCIgc3Ryb2tlPSIjOGE0YTE4IiBzdHJva2Utd2lkdGg9IjAuNSIvPgo8L3N2Zz4="/><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0f1117;--bg2:#181c24;--bg3:#1e2330;
+  --card:#1e2330;--card2:#252b3b;
+  --border:#2e3547;--border2:#3a4460;
+  --text:#e8eaf0;--text2:#8b92a8;--text3:#555e78;
+  --accent:#4f8ef7;--accent-bg:#1a2540;
+  --green:#1D9E75;--green-bg:#0d2b1f;--green-border:#1a4a32;
+  --amber:#d4890a;--amber-bg:#2a1f05;--amber-border:#5a3e0a;
+  --red:#e05555;--red-bg:#2a0f0f;--red-border:#5a2020;
+  --input-bg:#141820;--input-border:#2e3547;
+  --tab-active:#e8eaf0;--tab-border:#e8eaf0;
+  --btn-bg:#1e2330;--btn-hover:#252b3b;
+  --pri-bg:#e8eaf0;--pri-text:#0f1117;
+  --met-bg:#181c24;
+  --scroll:#2e3547;
+}
+body.light{
+  --bg:#f5f5f3;--bg2:#fff;--bg3:#f0f0ee;
+  --card:#fff;--card2:#f5f5f3;
+  --border:#e8e8e8;--border2:#ccc;
+  --text:#1a1a1a;--text2:#888;--text3:#bbb;
+  --accent:#185FA5;--accent-bg:#e6f1fb;
+  --green:#1D9E75;--green-bg:#EAF3DE;--green-border:#C0DD97;
+  --amber:#BA7517;--amber-bg:#fff8ed;--amber-border:#f5d98b;
+  --red:#A32D2D;--red-bg:#FCEBEB;--red-border:#F7C1C1;
+  --input-bg:#fff;--input-border:#ddd;
+  --tab-active:#1a1a1a;--tab-border:#1a1a1a;
+  --btn-bg:#fff;--btn-hover:#f5f5f3;
+  --pri-bg:#1a1a1a;--pri-text:#fff;
+  --met-bg:#f5f5f3;
+  --scroll:#ddd;
+}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;transition:background .2s,color .2s}
+.wrap{max-width:900px;margin:0 auto;padding:2rem 1.5rem}
+h1{font-size:22px;font-weight:500}
+.hdr{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem}
+.hdr p{font-size:13px;color:var(--text2);margin-top:4px}
+.hdr-btns{display:flex;gap:8px;align-items:center}
+.theme-toggle{background:none;border:1px solid var(--border);border-radius:20px;padding:4px 10px;cursor:pointer;font-size:12px;color:var(--text2);font-family:inherit}
+.theme-toggle:hover{background:var(--btn-hover)}
+.tabs{display:flex;border-bottom:1px solid var(--border);margin-bottom:1.5rem;overflow-x:auto}
+.tab{font-size:13px;padding:8px 16px;cursor:pointer;border:none;background:none;color:var(--text2);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tab.active{color:var(--tab-active);border-bottom-color:var(--tab-border);font-weight:500}
+.sec{display:none}.sec.active{display:block}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1rem 1.25rem;margin-bottom:1rem}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:1.5rem}
+.met{background:var(--met-bg);border-radius:8px;padding:.75rem 1rem}
+.met-l{font-size:11px;color:var(--text2);margin-bottom:4px;text-transform:uppercase;letter-spacing:.03em}
+.met-v{font-size:24px;font-weight:500}
+.g{color:var(--green)}.am{color:var(--amber)}.bl{color:var(--accent)}
+.day-grid{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1.25rem}
+.dc{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:.65rem 1rem;min-width:120px;flex:1;cursor:pointer}
+.dc:hover{border-color:var(--border2)}
+.dc.today{border-color:var(--accent);background:var(--accent-bg)}
+.dc-date{font-size:11px;color:var(--text2);margin-bottom:2px}
+.dc.today .dc-date{color:var(--accent);font-weight:500}
+.dc-count{font-size:20px;font-weight:500}
+.dc-sub{font-size:11px;color:var(--text3);margin-top:2px}
+.srow:last-child{border-bottom:none}
+.badge{font-size:11px;padding:2px 8px;border-radius:20px;font-weight:500;white-space:nowrap}
+.carrier-badge{font-size:10px;padding:1px 6px;border-radius:4px;font-weight:600;letter-spacing:.03em;white-space:nowrap;flex-shrink:0}
+.cb-fedex{background:#4b0082;color:#d8aaff}
+.cb-ups{background:#3d1f00;color:#f5a623}
+.cb-usps{background:#002868;color:#a0b8e8}
+.carrier-col{flex:0 0 44px}
+.bd{background:var(--green-bg);color:var(--green)}
+.bo{background:var(--accent-bg);color:var(--accent)}
+.bl2{background:var(--card2);color:var(--text2)}
+.bc{background:var(--red-bg);color:var(--red)}
+.retry-icon{display:inline-block;margin-left:5px;font-size:13px;color:#f59e0b;opacity:0.85;cursor:default}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.retry-icon.spinning{animation:spin 0.8s linear infinite}
+@keyframes hgspin{0%,100%{content:"⏳"}50%{content:"⌛"}}
+.chk-loading{display:inline-block;margin-left:4px;font-size:13px;animation:hgspin 1s steps(1,end) infinite;cursor:default}
+.chk-loading::before{content:"⏳"}
+.chk-tip{position:relative;display:inline-block}
+.chk-tip .chk-tiptext{visibility:hidden;background:#1e1e2e;color:#cdd6f4;font-size:11px;border-radius:5px;padding:4px 8px;position:absolute;z-index:99;bottom:130%;left:50%;transform:translateX(-50%);white-space:nowrap;border:1px solid #313244;pointer-events:none;opacity:0;transition:opacity 0.15s}
+.chk-tip:hover .chk-tiptext{visibility:visible;opacity:1}
+.bnf{background:var(--card2);color:var(--text3);border:1px solid var(--border)}
+.bu{background:var(--card2);color:var(--text3)}
+.upload-zone{border:1px dashed var(--border2);border-radius:12px;padding:2rem;text-align:center;cursor:pointer;transition:background .15s}
+.upload-zone:hover,.upload-zone.drag{background:var(--card2)}
+.upload-zone p{font-size:13px;color:var(--text2);margin-top:6px}
+.upload-zone strong{font-size:15px;font-weight:500}
+textarea{width:100%;font-family:monospace;font-size:12px;padding:10px;border:1px solid var(--input-border);border-radius:8px;resize:vertical;color:var(--text);background:var(--input-bg);line-height:1.5}
+textarea:focus{outline:none;border-color:var(--border2)}
+input[type=file]{display:none}
+input[type=range]{width:100%;accent-color:var(--accent)}
+input[type=text],input[type=number],input[type=tel],select{padding:7px 10px;border:1px solid var(--input-border);border-radius:8px;font-size:13px;font-family:inherit;color:var(--text);background:var(--input-bg)}
+input:focus,select:focus{outline:none;border-color:var(--border2)}
+.btn{font-size:13px;padding:7px 14px;border:1px solid var(--border);border-radius:8px;cursor:pointer;background:var(--btn-bg);color:var(--text);font-family:inherit;white-space:nowrap}
+.btn:hover{background:var(--btn-hover)}
+.btn.pri{background:var(--pri-bg);color:var(--pri-text);border-color:var(--pri-bg)}
+.btn.pri:hover{opacity:.88}
+.btn.red{color:var(--red);border-color:var(--red)}
+.btn.red:hover{background:var(--red-bg)}
+.btn.sms-btn{background:#2563eb;color:#fff;border-color:#2563eb}
+.btn.sms-btn:hover{background:#1d4ed8}
+.btn.sm{font-size:12px;padding:4px 10px}
+.btn-row{display:flex;gap:8px;margin-top:1rem;flex-wrap:wrap}
+.pwrap{display:none}.pwrap.show{display:block}
+.phdr{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.ptitle{font-size:13px;font-weight:500}
+.pright{display:flex;gap:12px;align-items:baseline}
+.pcount{font-size:12px;color:var(--text2);font-family:monospace}
+.peta{font-size:11px;color:var(--text3);font-family:monospace}
+.ptrack{height:5px;background:var(--card2);border-radius:3px;overflow:hidden;margin-bottom:8px}
+.pfill{height:100%;background:var(--text);border-radius:3px;transition:width .25s ease;width:0%}
+.pdetail{font-size:11px;color:var(--text2);font-family:monospace;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.pdetail span{display:flex;align-items:center;gap:4px}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block;flex-shrink:0}
+.dok{background:#1D9E75}.dch{background:#4f8ef7}.der{background:#E24B4A}.dsk{background:#555e78}
+#pcur{margin-left:auto;color:var(--text3);max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.log{font-size:12px;font-family:monospace;color:var(--text2);max-height:160px;overflow-y:auto}
+.log::-webkit-scrollbar{width:4px}.log::-webkit-scrollbar-track{background:transparent}.log::-webkit-scrollbar-thumb{background:var(--scroll);border-radius:2px}
+.le{padding:3px 0;border-bottom:1px solid var(--border);line-height:1.5}
+.le:last-child{border-bottom:none}
+.lec{color:var(--accent);font-weight:500}
+.lee{color:var(--red)}
+.les{color:#1D9E75;font-weight:500}
+.pill-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1rem}
+.pill{font-size:12px;padding:4px 12px;border-radius:20px;border:1px solid var(--border);cursor:pointer;background:none;color:var(--text2)}
+.pill:hover{border-color:var(--border2)}
+.pill.active{background:var(--text);color:var(--bg);border-color:var(--text)}
+.srow2{display:flex;gap:8px;margin-bottom:1rem}
+.srow2 input{flex:1}
+.warn{font-size:12px;color:var(--amber);background:var(--amber-bg);border:1px solid var(--amber-border);border-radius:8px;padding:8px 12px;margin-bottom:1rem;line-height:1.6}
+.info{font-size:12px;color:var(--accent);background:var(--accent-bg);border:1px solid var(--border);border-radius:8px;padding:8px 12px;margin-bottom:1rem}
+.sched-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:1rem}
+.sc{background:var(--card2);border-radius:8px;padding:.75rem 1rem}
+.sc-time{font-size:18px;font-weight:500}
+.sc-lbl{font-size:12px;color:var(--text2);margin-top:2px}
+.sc-next{font-size:11px;color:var(--text3);margin-top:6px;font-family:monospace}
+.prow{display:flex;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--border);gap:10px}
+.prow:last-child{border-bottom:none}
+.paddr{font-family:monospace;font-size:12px;flex:1;min-width:0}
+.paddr-m{color:var(--text)}
+.perr{font-size:10px;color:var(--red);margin-top:2px;word-break:break-all;font-family:monospace}
+.pmeta{font-size:10px;color:var(--text3);margin-top:2px}
+.psl{font-size:12px;font-family:monospace;white-space:nowrap;flex-shrink:0}
+.pok{color:#1D9E75}.pfail{color:#E24B4A}.pidle{color:var(--text3)}.pact{color:var(--accent);font-weight:500}
+.field-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.field-row label{font-size:13px;color:var(--text);min-width:130px}
+.tip{font-size:11px;color:var(--text3);margin-top:4px;line-height:1.5}
+.divider{border:none;border-top:1px solid var(--border);margin:1rem 0}
+.sms-step{display:flex;gap:10px;margin-bottom:10px;align-items:flex-start}
+.sms-num{background:#2563eb;color:#fff;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;flex-shrink:0;margin-top:1px}
+.sms-txt{font-size:13px;color:var(--text);line-height:1.5}
+.sms-txt code{background:var(--card2);padding:1px 5px;border-radius:4px;font-size:12px}
+.notif-banner{background:var(--accent-bg);border:1px solid var(--border);border-radius:8px;padding:10px 14px;font-size:13px;color:var(--accent);margin-bottom:1rem;display:none}
+.notif-banner.show{display:block}
+.update-banner{font-size:13px;font-weight:500;padding:8px 14px;border-radius:8px;margin-bottom:10px;display:none}
+.update-banner.updating{display:block;background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-border)}
+.update-banner.done{display:block;background:var(--green-bg);color:var(--green);border:1px solid var(--green-border)}
+.srow{display:flex;align-items:center;padding:7px 0;border-bottom:1px solid var(--border);font-size:13px;gap:4px;min-width:0}
+.srow .tn{font-family:monospace;color:#cdd6f4;font-size:11px;flex:0 0 120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srow .eta-col{font-size:11px;color:var(--text);flex:0 0 185px}
+.srow .del-col{flex:0 0 18px;text-align:center;display:flex;align-items:center}.pkg-del-btn{background:none;border:none;color:rgba(255,255,255,0.45);cursor:pointer;font-size:17px;padding:0 3px;line-height:1;transition:color 0.15s}.pkg-del-btn:hover{color:#ef4444}
+.srow .updated-col{font-size:11px;color:#a6adc8;flex:0 0 95px;text-align:right;white-space:nowrap;flex-shrink:0}.srow .shipper-col{flex:0 0 115px;font-size:11px;color:var(--text2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.srow .city-col{flex:0 0 80px;font-size:11px;color:var(--text2)}
+.srow .badge-col{flex:0 0 140px;display:inline-flex;align-items:center;flex-wrap:nowrap;gap:3px;overflow:visible}
+@media(max-width:600px){
+  .grid4{grid-template-columns:repeat(2,1fr)}
+  .sched-grid{grid-template-columns:1fr}
+  .tn{flex:0 0 100px}
+  .hdr{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hdr">
+    <div>
+      <h1>zxcv Package Tracker</h1>
+      <p id="last-check">Never checked &mdash; hit "Check now" to start</p>
+    </div>
+    <div class="hdr-btns">
+      <button class="theme-toggle" id="theme-btn" onclick="toggleTheme()">&#9728; Light</button>
+      <button class="btn sm" onclick="exportCSV()">Export CSV</button>
+      <button class="btn sm" id="retry-btn" onclick="retryFailed()" style="display:none">Retry failed</button>
+      <button class="btn sm" id="recheck-btn" onclick="recheckAll()" title="Re-check everything including delivered packages">Recheck all</button>
+      <button class="btn red sm" id="stop-btn" onclick="stopCheck()" style="display:none">Stop</button>
+      <button class="btn pri" id="check-btn" onclick="checkNow()">Check now</button>
+    </div>
+  </div>
+
+  <div id="notif-banner" class="notif-banner">Enable browser notifications for in-app alerts. <a href="#" onclick="reqNotif();return false" style="color:#185FA5;font-weight:500;text-decoration:none">Enable</a></div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="dashboard" onclick="switchTab(this)">Dashboard</button>
+    <button class="tab" data-tab="packages" onclick="switchTab(this)">Packages</button>
+    <button class="tab" data-tab="import" onclick="switchTab(this)">Import</button>
+    <button class="tab" data-tab="proxies" onclick="switchTab(this)">Proxies <span id="pbadge" style="font-size:11px;color:#888"></span></button>
+    <button class="tab" data-tab="schedule" onclick="switchTab(this)">Schedule</button>
+    <button class="tab" data-tab="sms" onclick="switchTab(this)">SMS <span id="smsdot" style="display:none;color:#2563eb">&#9679;</span></button>
+    <button class="tab" data-tab="settings" onclick="switchTab(this)">⚙ Settings</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="sec-dashboard" class="sec active">
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:1.5rem">
+      <div class="met"><div class="met-l">Total tracked</div><div class="met-v" id="m-total">0</div></div>
+      <div class="met"><div class="met-l">Delivered</div><div class="met-v g" id="m-del">0</div></div>
+      <div class="met"><div class="met-l">In transit</div><div class="met-v am" id="m-transit">0</div></div>
+      <div class="met"><div class="met-l">Changes</div><div class="met-v bl" id="m-chg">0</div></div>
+      <div class="met" style="cursor:pointer" onclick="cycleCarrierFilter()" title="Click to filter by carrier">
+        <div class="met-l" id="m-carrier-lbl">Carriers</div>
+        <div style="display:flex;gap:4px;align-items:center;margin-top:4px;flex-wrap:wrap" id="m-carriers"></div>
+      </div>
+    </div>
+    <div id="pwrap" class="pwrap card" style="padding:.85rem 1.25rem;margin-bottom:1rem">
+      <div class="phdr">
+        <span class="ptitle">Checking packages...</span>
+        <div class="pright"><span class="peta" id="peta"></span><span class="pcount" id="pcount">0 / 0</span></div>
+      </div>
+      <div class="ptrack"><div class="pfill" id="pfill"></div></div>
+      <div class="pdetail">
+        <span><span class="dot dok"></span><span id="pok">0 unchanged</span></span>
+        <span><span class="dot dch"></span><span id="pchg">0 changed</span></span>
+        <span><span class="dot der"></span><span id="perr">0 errors</span></span>
+        <span><span class="dot dsk"></span><span id="pskip">0 skipped</span></span>
+        <span id="pcur"></span>
+      </div>
+    </div>
+    <div class="card">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px">
+        <span style="font-size:14px;font-weight:500">Activity log</span>
+        <div style="display:flex;gap:6px;align-items:center">
+          <button class="btn sm" onclick="downloadLog()" title="Download full log to send for debugging">⬇ Download log</button>
+          <button class="btn sm" onclick="copyForClaude()" title="Copy log to clipboard — paste directly into Claude.ai chat" id="copy-claude-btn">📋 Copy for Claude</button>
+          <button class="btn sm" onclick="diagnoseWithClaude()" title="Send log to Claude for diagnosis" id="diagnose-btn">🤖 Diagnose</button><button class="btn sm" onclick="localStorage.removeItem('zxcv_claude_key');alert('API key cleared. Click Diagnose to re-enter.')" title="Clear saved API key" style="font-size:10px;padding:3px 7px">✕ key</button>
+          <button class="btn sm" onclick="clearLog()">Clear</button>
+        </div>
+      </div>
+      <div id="claude-diagnosis" style="display:none;font-size:12px;background:var(--accent-bg);border:1px solid var(--border);border-radius:8px;padding:10px;margin-bottom:10px;white-space:pre-wrap;line-height:1.5"></div>
+      <div class="log" id="log" style="max-height:300px"><div style="color:#aaa;font-size:13px;padding:4px 0">No activity yet. Import packages and hit Check now.</div></div>
+    </div>
+  </div>
+
+  <!-- PACKAGES -->
+  <div id="sec-packages" class="sec">
+    <div id="day-grid" class="day-grid" style="display:none"></div>
+    <div class="srow2">
+      <input type="text" id="search" placeholder="Search tracking # or date..." oninput="renderPkgs()"/>
+      <select id="sort" onchange="renderPkgs()">
+        <option value="eta" selected>Sort by earliest arrival</option>
+        <option value="status">Sort by status</option>
+        <option value="tn">Sort by tracking #</option>
+      </select>
+    </div>
+    <div class="pill-row">
+      <button class="pill active" data-filter="all" onclick="setFilter('all',this)">All</button>
+      <button class="pill" data-filter="today" onclick="setFilter('today',this)">Arriving today</button>
+      <button class="pill" data-filter="fedex" onclick="setFilter('fedex',this)">FedEx</button>
+      <button class="pill" data-filter="ups" onclick="setFilter('ups',this)">UPS</button>
+      <button class="pill" data-filter="usps" onclick="setFilter('usps',this)">USPS</button>
+      <button class="pill" data-filter="On the way" onclick="setFilter('On the way',this)">On the way</button>
+      <button class="pill" data-filter="Delivered" onclick="setFilter('Delivered',this)">Delivered</button>
+      <button class="pill" data-filter="Label created" onclick="setFilter('Label created',this)">Label created</button>
+      <button class="pill" onclick="setFilter('Unknown',this)">Unknown</button>
+    </div>
+    <div class="card" style="padding:.5rem 1.25rem;overflow-x:auto">
+      <div style="display:flex;align-items:center;padding:6px 0;border-bottom:1px solid var(--border);font-size:11px;color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.05em;gap:4px;min-width:800px">
+        <span style="flex:0 0 18px"></span>
+        <span style="flex:0 0 44px">Carrier</span>
+        <span style="flex:0 0 120px">Tracking #</span>
+        <span style="flex:0 0 140px">Status</span>
+        <span style="flex:0 0 185px">ETA &amp; Window</span>
+        <span style="flex:0 0 115px">Shipper</span>
+        <span style="flex:0 0 80px">Origin</span>
+        <span style="flex:1"></span>
+        <span style="flex:0 0 95px;text-align:right;white-space:nowrap;flex-shrink:0">Last Updated</span>
+      </div>
+      <div id="pkglist" style="min-width:800px"><div style="padding:1rem 0;font-size:13px;color:#aaa">No packages loaded. Go to Import tab.</div></div>
+    </div>
+  </div>
+
+  <!-- IMPORT -->
+  <div id="sec-import" class="sec">
+    <!-- Original CSV Upload -->
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:12px">Upload FedEx CSV export</div>
+      <div class="upload-zone" id="dropzone" onclick="document.getElementById('csvfile').click()">
+        <strong id="droplabel">Click to upload</strong>
+        <p>or drag and drop your DataExport CSV here</p>
+        <input type="file" id="csvfile" accept=".csv" onchange="handleCSV(event)"/>
+      </div>
+    </div>
+
+    <!-- Batch Import -->
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:4px">Batch import tracking numbers</div>
+      <p class="tip" style="margin-bottom:8px">Paste any format: one per line, comma-separated, space-separated, or mixed. Auto-detects carrier for each number.</p>
+      <textarea id="manual" style="height:120px" placeholder="398872401885, 380118379311&#10;1Z999AA10123456784&#10;9400111899223100001234 9261290100130612691790&#10;789456123012"></textarea>
+      <div class="btn-row">
+        <button class="btn pri" onclick="batchPreview()">Preview import</button>
+        <button class="btn" onclick="document.getElementById('manual').value='';document.getElementById('batch-preview').style.display='none'">Clear</button>
+      </div>
+      <div id="batch-preview" style="display:none;margin-top:14px">
+        <div id="batch-stats" style="background:var(--met-bg);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:12px;color:var(--text2)"></div>
+        <div id="batch-list" style="max-height:320px;overflow-y:auto;border:1px solid var(--border);border-radius:8px"></div>
+        <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center">
+          <button class="btn pri" onclick="batchAddSelected()">Add selected to dashboard</button>
+          <button class="btn" onclick="batchSelectAll()">Select all</button>
+          <button class="btn" onclick="batchDeselectAll()">Deselect all</button>
+          <span id="batch-feedback" style="font-size:12px;color:var(--text2);margin-left:auto"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAP Email Import -->
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:4px">Import from Email (IMAP)</div>
+      <p class="tip" style="margin-bottom:14px">Connect to your email and automatically find tracking numbers from shipping notifications.</p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">
+        <label style="color:#ccc;font-size:.85rem">
+          Email Provider
+          <select id="imapPreset" onchange="imapPresetChanged()"
+            style="width:100%;margin-top:4px;background:#1a1a2e;color:#e0e0e0;border:1px solid #333;border-radius:6px;padding:8px 10px;font-size:.9rem">
+            <option value="gmail">Gmail</option>
+            <option value="outlook">Outlook / Hotmail</option>
+            <option value="yahoo">Yahoo Mail</option>
+            <option value="icloud">iCloud Mail</option>
+            <option value="aol">AOL Mail</option>
+            <option value="zoho">Zoho Mail</option>
+            <option value="custom">Custom IMAP Server</option>
+          </select>
+        </label>
+        <label style="color:#ccc;font-size:.85rem">
+          Scan last N days
+          <input type="number" id="imapDaysBack" value="30" min="1" max="365"
+            style="width:100%;margin-top:4px;background:#1a1a2e;color:#e0e0e0;border:1px solid #333;border-radius:6px;padding:8px 10px;font-size:.9rem" />
+        </label>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">
+        <label style="color:#ccc;font-size:.85rem">
+          Email / Username
+          <input type="email" id="imapUsername" placeholder="you@gmail.com"
+            style="width:100%;margin-top:4px;background:#1a1a2e;color:#e0e0e0;border:1px solid #333;border-radius:6px;padding:8px 10px;font-size:.9rem" />
+        </label>
+        <label style="color:#ccc;font-size:.85rem">
+          Password / App Password
+          <input type="password" id="imapPassword" placeholder="App password (not regular password)"
+            style="width:100%;margin-top:4px;background:#1a1a2e;color:#e0e0e0;border:1px solid #333;border-radius:6px;padding:8px 10px;font-size:.9rem" />
+        </label>
+      </div>
+
+      <div id="imapProviderHint"
+        style="background:#1a1a2e;border:1px solid #444;border-radius:8px;padding:10px 14px;margin-bottom:12px;font-size:.82rem;color:#f0c040;display:block">
+        Gmail requires an <b>App Password</b>, not your regular Google password.
+        <a href="https://myaccount.google.com/apppasswords" target="_blank" style="color:#4fc3f7">Generate one here</a>.
+        You must have 2-Step Verification enabled first.
+      </div>
+
+      <details style="margin-bottom:12px">
+        <summary style="color:#4fc3f7;cursor:pointer;font-size:.85rem;user-select:none">Advanced Options</summary>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:10px">
+          <label style="color:#ccc;font-size:.85rem">IMAP Host
+            <input type="text" id="imapHost" placeholder="imap.gmail.com"
+              style="width:100%;margin-top:4px;background:#1a1a2e;color:#e0e0e0;border:1px solid #333;border-radius:6px;padding:8px 10px;font-size:.9rem" />
+          </label>
+          <label style="color:#ccc;font-size:.85rem">Port
+            <input type="number" id="imapPort" value="993"
+              style="width:100%;margin-top:4px;background:#1a1a2e;color:#e0e0e0;border:1px solid #333;border-radius:6px;padding:8px 10px;font-size:.9rem" />
+          </label>
+          <label style="color:#ccc;font-size:.85rem">Folder
+            <input type="text" id="imapFolder" value="INBOX"
+              style="width:100%;margin-top:4px;background:#1a1a2e;color:#e0e0e0;border:1px solid #333;border-radius:6px;padding:8px 10px;font-size:.9rem" />
+          </label>
+        </div>
+        <div style="margin-top:8px">
+          <label style="color:#ccc;font-size:.85rem">
+            <input type="checkbox" id="imapSSL" checked style="margin-right:6px" /> Use SSL/TLS (recommended)
+          </label>
+        </div>
+      </details>
+
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <button class="btn" id="btnTestImap" onclick="testImapConnection()">Test Connection</button>
+        <button class="btn pri" id="btnImportImap" onclick="importFromImap()">Import from Email</button>
+        <span id="imapStatus" style="color:#aaa;font-size:.85rem"></span>
+      </div>
+
+      <div id="imapResults" style="display:none;margin-top:14px">
+        <div id="imapResultsStats" style="background:#1a1a2e;border:1px solid #333;border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:.85rem;color:#aaa"></div>
+        <div id="imapResultsList" style="max-height:300px;overflow-y:auto;background:#12121f;border:1px solid #333;border-radius:8px;padding:8px"></div>
+        <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+          <button class="btn pri" onclick="imapAddSelected()">Add Selected to Dashboard</button>
+          <button class="btn" onclick="imapSelectAll()">Select All</button>
+          <button class="btn" onclick="imapDeselectAll()">Deselect All</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manage -->
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:10px">Manage</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" onclick="clearDelivered()">Remove delivered</button>
+        <button class="btn" onclick="resetStatuses()" title="Reset all statuses to Unknown so they get re-checked fresh">Reset all statuses</button>
+        <button class="btn red" onclick="clearAll()">Clear all packages</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROXIES -->
+  <div id="sec-proxies" class="sec">
+    <div class="card" style="margin-bottom:1rem">
+      <div style="font-size:14px;font-weight:500;margin-bottom:8px">&#127381; Local proxy server</div>
+      <div style="font-size:13px;color:#666;margin-bottom:10px">Run the companion Python script to enable real proxy routing. Without it, browsers cannot route through HTTP proxies due to CORS restrictions.</div>
+      <div style="font-family:monospace;font-size:12px;background:#f5f5f3;border-radius:8px;padding:10px;margin-bottom:10px;line-height:1.8">
+        pip install flask flask-cors requests<br>
+        python fedex-proxy-server.py
+      </div>
+      <div style="font-size:12px;font-weight:500" id="server-status">&#8987; Checking for local server...</div>
+      <div class="btn-row" style="margin-top:10px"><button class="btn sm" onclick="checkLocalServer()">Re-check connection</button></div>
+    </div>
+    <div class="warn"><strong>Browser proxy limitation:</strong> Due to CORS, browsers cannot route requests through HTTP proxies directly. The proxy params are forwarded to the allorigins.win relay but it ignores them &mdash; all requests still come from their IP. This is why FOGLDN shows them OK but the app shows errors. Run the local server above to fix this.</div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:8px">Paste proxies</div>
+      <div style="font-size:12px;color:#888;margin-bottom:10px;line-height:1.7">
+        <code style="background:#f5f5f3;padding:1px 5px;border-radius:4px">host:port:user:pass</code> &mdash; credential auth<br>
+        <code style="background:#f5f5f3;padding:1px 5px;border-radius:4px">host:port</code> &mdash; IP whitelist auth
+      </div>
+      <textarea id="proxy-input" style="height:130px" placeholder="host:port:user:pass&#10;host:port"></textarea>
+      <div class="btn-row">
+        <button class="btn pri" onclick="loadProxies()">Load proxies</button>
+        <button class="btn" onclick="testProxies()">Test all</button>
+        <button class="btn" onclick="exportOkProxies()">Export working</button>
+        <button class="btn red" onclick="clearProxies()">Clear</button>
+      </div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:8px">Test carriers</div>
+      <div style="display:flex;gap:12px;align-items:center;margin-bottom:10px;flex-wrap:wrap">
+        <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer"><input type="checkbox" id="test-carrier-fedex" checked> FedEx</label>
+        <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer"><input type="checkbox" id="test-carrier-ups" checked> UPS</label>
+        <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer"><input type="checkbox" id="test-carrier-usps" checked> USPS</label>
+        <button class="btn" onclick="testProxies()" style="margin-left:auto">Re-test</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn sm red" onclick="removeFailingFor('fedex')">Remove FedEx failures</button>
+        <button class="btn sm red" onclick="removeFailingFor('ups')">Remove UPS failures</button>
+        <button class="btn sm red" onclick="removeFailingFor('usps')">Remove USPS failures</button>
+        <button class="btn sm red" onclick="removeFailingFor('all')">Remove all failures</button>
+      </div>
+    </div>
+    <div id="plist-card" class="card" style="display:none">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:8px">
+        <span style="font-size:14px;font-weight:500">Proxy results</span>
+        <span style="font-size:12px;font-family:monospace;color:#888" id="pstats"></span>
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap">
+        <button class="btn sm" onclick="pfilt='all';renderProxies()">All</button>
+        <button class="btn sm" onclick="pfilt='ok';renderProxies()">OK</button>
+        <button class="btn sm" onclick="pfilt='fail';renderProxies()">Failed</button>
+        <button class="btn sm" onclick="pfilt='idle';renderProxies()">Untested</button>
+      </div>
+      <div id="plist"></div>
+    </div>
+  </div>
+
+  <!-- SCHEDULE -->
+  <div id="sec-schedule" class="sec">
+    <div class="warn">Tab must stay open for scheduled checks. Pin this tab in Chrome.</div>
+    <div class="sched-grid">
+      <div class="sc"><div class="sc-time">8:00 AM CST</div><div class="sc-lbl">Morning check + SMS</div><div class="sc-next" id="next-morn">&mdash;</div></div>
+      <div class="sc"><div class="sc-time">11:00 PM CST</div><div class="sc-lbl">Evening check</div><div class="sc-next" id="next-eve">&mdash;</div></div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:12px">Check settings</div>
+      <div class="field-row">
+        <label>Concurrency</label>
+        <input type="range" id="concur" min="1" max="8" value="3" oninput="document.getElementById('cv').textContent=this.value" style="max-width:200px;flex:1"/>
+        <span id="cv" style="font-weight:500;min-width:18px;text-align:center">3</span>
+        <span style="font-size:12px;color:#888">simultaneous</span>
+      </div>
+      <p class="tip" style="margin-bottom:12px">Higher = faster but riskier for rate limits. 3 is a safe default.</p>
+      <hr class="divider"/>
+      <div class="field-row">
+        <label>Delay between requests</label>
+        <input type="number" id="rdelay" value="350" min="50" max="5000" style="width:80px"/>
+        <span style="font-size:12px;color:#888">ms</span>
+      </div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:10px">Browser notifications</div>
+      <button class="btn pri" id="notif-btn" onclick="reqNotif()">Enable push notifications</button>
+      <div style="font-size:12px;color:#888;margin-top:8px" id="notif-status">Not enabled</div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:6px">Next check scope</div>
+      <div style="font-size:13px;color:#666" id="chk-scope">No packages loaded.</div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:10px">🚚 Live out-for-delivery tracking</div>
+      <div style="font-size:13px;color:#888;margin-bottom:12px">When packages go out for delivery, automatically polls one rep per delivery window every 20 min. When delivered, rechecks all packages in that group.</div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+        <button class="btn pri" id="ofd-toggle-btn" onclick="if(_ofdActive){stopOfdTracking();}else{startOfdTracking();}">🚚 Start live tracking</button>
+        <span id="ofd-status-lbl" style="font-size:12px;color:#888">Inactive — starts automatically after any check run with OFD packages</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SMS -->
+  <div id="sec-discord" class="sec" style="display:none">
+    <div class="card">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px">
+        <span style="font-size:22px">🔔</span>
+        <div>
+          <div style="font-size:15px;font-weight:600">Discord Notifications</div>
+          <div style="font-size:12px;color:#888">Get delivery updates in your Discord server via webhook</div>
+        </div>
+      </div>
+      <div class="sms-steps">
+        <div class="sms-step"><div class="sms-num">1</div><div class="sms-txt">In Discord: <strong>Server Settings → Integrations → Webhooks → New Webhook</strong>. Choose a channel, copy the webhook URL.</div></div>
+        <div class="sms-step"><div class="sms-num">2</div><div class="sms-txt">Paste the webhook URL below. Live OFD updates will be sent every 20 min only when the ETA changes.</div></div>
+      </div>
+      <div class="field-row" style="margin-top:12px">
+        <label>Webhook URL</label>
+        <input type="text" id="discord-webhook" placeholder="https://discord.com/api/webhooks/..." style="flex:1;font-size:11px" oninput="saveDiscord()"/>
+      </div>
+      <div class="field-row" style="margin-top:8px">
+        <label style="display:flex;align-items:center;gap:6px;cursor:pointer">
+          <input type="checkbox" id="discord-ofd" checked onchange="saveDiscord()"> Live OFD alerts (every 20 min, only on ETA change)
+        </label>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
+        <button class="btn sms-btn" onclick="sendTestDiscord()">Send test message</button>
+        <button class="btn" onclick="sendDiscordSummaryNow()">Send summary now</button>
+      </div>
+      <div style="margin-top:8px;font-size:12px" id="discord-feedback"></div>
+      <div style="margin-top:10px;font-size:12px;color:#666">Status: <span id="discord-status-lbl">Not configured</span></div>
+    </div>
+  </div>
+
+  <div id="sec-sms" class="sec">
+    <div class="card">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px">
+        <span style="font-size:22px">&#128242;</span>
+        <div>
+          <div style="font-size:14px;font-weight:500">SMS morning summary</div>
+          <div style="font-size:12px;color:#888">Sends at 8:30 AM CST via TextBelt (free, 1 SMS/day)</div>
+        </div>
+        <div style="margin-left:auto;font-size:12px;color:#888" id="sms-status-lbl">Not configured</div>
+      </div>
+      <div style="font-size:13px;font-weight:500;margin-bottom:10px">Setup &mdash; no account needed</div>
+      <div class="sms-step"><div class="sms-num">1</div><div class="sms-txt">Enter your phone number below (US numbers work out of the box with the free key)</div></div>
+      <div class="sms-step"><div class="sms-num">2</div><div class="sms-txt">Use API key <code>textbelt</code> for 1 free SMS/day. For more, buy credits at <a href="https://textbelt.com" target="_blank" style="color:#2563eb">textbelt.com</a> and use that key instead.</div></div>
+      <div class="sms-step"><div class="sms-num">3</div><div class="sms-txt">Hit "Send test SMS" to confirm it works, then you are done.</div></div>
+      <hr class="divider"/>
+      <div class="field-row" style="margin-top:12px">
+        <label>Your phone number</label>
+        <input type="tel" id="sms-phone" placeholder="+12223334444" style="width:180px" oninput="saveSMS()"/>
+        <span class="tip">Include country code</span>
+      </div>
+      <div class="field-row">
+        <label>API key</label>
+        <input type="text" id="sms-key" value="textbelt" style="width:140px" oninput="saveSMS()"/>
+        <span class="tip">Use "textbelt" for free (1/day)</span>
+      </div>
+      <div class="btn-row">
+        <button class="btn sms-btn" onclick="sendTestSMS()">Send test SMS</button>
+        <button class="btn" onclick="sendSMSNow()">Send summary now</button>
+      </div>
+      <div id="sms-feedback" style="margin-top:10px;font-size:12px;color:#888"></div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:10px">Message preview</div>
+      <div style="font-size:12px;font-family:monospace;background:#f5f5f3;border-radius:8px;padding:12px;line-height:1.8;color:#444;white-space:pre-wrap" id="sms-preview">Configure your phone number to preview.</div>
+      <div class="btn-row"><button class="btn sm" onclick="refreshPreview()">Refresh</button></div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:8px">Schedule</div>
+      <div style="font-size:13px;color:#666">SMS fires at <strong>8:30 AM CST</strong> &mdash; 30 min after the 8 AM check finishes. No SMS sent if zero packages are in transit.</div>
+      <p class="tip" style="margin-top:6px">TextBelt free tier: 1 SMS/day. Buy credits for more: ~$0.016/text.</p>
+    </div>
+  </div>
+
+  <!-- SETTINGS -->
+  <div id="sec-settings" class="sec">
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:16px">FedEx API Credentials</div>
+      <p class="tip" style="margin-bottom:14px">Get a free Client ID &amp; Secret at <a href="https://developer.fedex.com" target="_blank" style="color:var(--accent)">developer.fedex.com</a> → Create Project → Track API. Uses the official FedEx API — no proxies needed for FedEx.</p>
+      <div class="field-row">
+        <label>Client ID</label>
+        <input type="text" id="fedex-client-id" placeholder="l7xxxxxxxxxxxxxxxxxxxx" style="flex:1;font-family:monospace;font-size:12px" oninput="saveFedExCreds()"/>
+      </div>
+      <div class="field-row">
+        <label>Client Secret</label>
+        <input type="password" id="fedex-client-secret" placeholder="••••••••••••••••" style="flex:1;font-family:monospace;font-size:12px" oninput="saveFedExCreds()"/>
+      </div>
+      <div class="btn-row">
+        <button class="btn pri" onclick="testFedExCreds()">Test credentials</button>
+        <button class="btn red" onclick="clearFedExCreds()">Clear</button>
+      </div>
+      <div id="fedex-creds-status" style="margin-top:10px;font-size:12px;color:var(--text2)"></div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:500;margin-bottom:8px">How FedEx API works</div>
+      <p style="font-size:13px;color:var(--text2);line-height:1.6">When credentials are set, the server uses the official FedEx Track API instead of Playwright scraping. This is faster, more reliable, and bypasses all bot detection. The server auto-refreshes the access token every hour.</p>
+      <div style="margin-top:10px;font-size:12px;color:var(--text3)">Environment: <strong>Production</strong> — make sure your project is set to Production in the FedEx developer portal.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+var VERSION="v0.9.5";
+var pkgs={}, proxies=[], filter="all", pfilt="all";
+var changeCount=0, notifGranted=false, timers=[];
+var stopReq=false, pidx=0, checkStart=null;
+var smsSettings={phone:"",key:"textbelt"};
+var discordSettings={webhook:"",ofdAlerts:true};
+var SKIP=new Set(["Delivered","Cancelled","Not found"]);
+function isSkipped(status){
+  if(!status)return false;
+  // Plain "Delivered" (no date) is NOT skipped — needs recheck to get delivery date
+  // "Delivered on ..." (with date) IS skipped — fully resolved
+  if(status==="Delivered")return false;
+  if(SKIP.has(status))return true;
+  if(status.startsWith("Delivered on "))return true;
+  return false;
+}
+var PROXY_BASE="https://api.allorigins.win/raw?url=";
+var PROXY=window.location.origin;
+var LOCAL="http://localhost:5055";
+var useLocal=false;
+
+// Check if local proxy server is running
+var _persistLoaded=false;
+async function checkLocalServer(){
+  try{
+    var r=await fetch(LOCAL+"/ping",{signal:AbortSignal.timeout(2000)});
+    var d=await r.json();
+    if(d.status==="ok"){
+      var wasOffline=!useLocal;
+      useLocal=true;
+      var el=document.getElementById("server-status");
+      if(el){el.textContent="\u2713 Local proxy server connected ("+d.proxy_count+" proxies)";el.style.color="#1D9E75"}
+      log("Local proxy server connected on port 5055 \u2014 using real proxy routing","c");
+      // Load persisted data on first connect OR when reconnecting after offline
+      if(!_persistLoaded||wasOffline){
+        _persistLoaded=true;
+        _loadPersistedData();
+      }
+      return true;
+    }
+  }catch(e){}
+  useLocal=false;
+  _persistLoaded=false; // reset so we reload when server comes back
+  var el=document.getElementById("server-status");
+  if(el){el.textContent="\u2717 Not running \u2014 using browser fallback (limited)";el.style.color="#a32d2d"}
+  return false;
+}
+setInterval(checkLocalServer,10000);
+
+// ── PERSISTENT FILE STORAGE ───────────────────────────────────────
+async function _loadPersistedData(){
+  log("[C] Loading persisted data from server files...","c");
+  try{
+    // Load proxies.txt
+    var pr=await fetch(LOCAL+"/get-proxies");
+    if(!pr.ok){log("[C] get-proxies returned HTTP "+pr.status,"e");}
+    else{
+      var pd=await pr.json();
+      if(pd.exists&&pd.proxies&&!proxies.length){
+        var lines=pd.proxies.split("\n").filter(function(l){return l.trim();});
+        proxies=lines.map(function(l){
+          var p=l.trim().split(":");
+          return p.length>=4?{host:p[0],port:p[1],user:p[2],pass:p[3],status:"idle"}
+                            :{host:p[0],port:p[1]||"",user:"",pass:"",status:"idle"};
+        });
+        log("[C] Auto-loaded "+proxies.length+" proxies from proxies.txt","c");
+        var pcEl=document.getElementById("proxies-count");
+        if(pcEl)pcEl.textContent=proxies.length+" proxies";
+        var pbadge=document.getElementById("pbadge");
+        if(pbadge)pbadge.textContent="("+proxies.length+")";
+        renderProxies();
+        // Sync to server (it already has the file but keeps in-memory state in sync)
+        await fetch(LOCAL+"/load-proxies",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({proxies:pd.proxies})});
+        log("[C] Proxies synced to server in-memory","c");
+      }else if(!pd.exists){
+        log("[C] proxies.txt not found — load proxies and they will be saved automatically","c");
+      }else if(proxies.length){
+        log("[C] Proxies already loaded ("+proxies.length+"), skipping file load","c");
+      }
+    }
+  }catch(e){log("[C] proxies load error: "+e.message,"e");}
+
+  try{
+    // Load config.ini — smsSettings uses .key not .apiKey
+    var cr=await fetch(LOCAL+"/get-config");
+    if(!cr.ok){log("[C] get-config returned HTTP "+cr.status,"e");}
+    else{
+      var cfg=await cr.json();
+      log("[C] config.ini: phone="+JSON.stringify(cfg.phone)+" key="+JSON.stringify(cfg.textbelt_key)+" fedex_id="+JSON.stringify(cfg.fedex_id));
+      if(cfg.phone||cfg.textbelt_key){
+        if(cfg.phone){
+          smsSettings.phone=cfg.phone;
+          var phoneEl=document.getElementById("sms-phone");
+          if(phoneEl)phoneEl.value=cfg.phone;
+        }
+        if(cfg.textbelt_key){
+          smsSettings.key=cfg.textbelt_key; // .key not .apiKey
+          var keyEl=document.getElementById("sms-key");
+          if(keyEl)keyEl.value=cfg.textbelt_key;
+        }
+        updateSMSStatus();refreshPreview();
+        log("[C] SMS config loaded: "+cfg.phone,"c");
+      }
+      if(cfg.discord_webhook){
+        discordSettings.webhook=cfg.discord_webhook;
+        var dwEl=document.getElementById("discord-webhook");
+        if(dwEl)dwEl.value=cfg.discord_webhook;
+        var ddot=document.getElementById("discorddot");
+        if(ddot)ddot.style.display="";
+        log("[C] Discord webhook loaded from config.ini","c");
+      }
+      if(cfg.fedex_id||cfg.fedex_secret){
+        var fi=document.getElementById("fedex-client-id");
+        var fs=document.getElementById("fedex-client-secret");
+        if(fi&&cfg.fedex_id)fi.value=cfg.fedex_id;
+        if(fs&&cfg.fedex_secret)fs.value=cfg.fedex_secret;
+        log("[C] FedEx API credentials loaded from config.ini","c");
+      }
+    }
+  }catch(e){log("[C] config load error: "+e.message,"e");}
+
+  try{
+    // Load packages.json (only if localStorage is empty)
+    if(!Object.keys(pkgs).length){
+      var pkgr=await fetch(LOCAL+"/load-packages");
+      var pkgd=await pkgr.json();
+      if(pkgd.exists&&Object.keys(pkgd.packages).length){
+        pkgs=pkgd.packages;
+        saveStorage();
+        updateMetrics();renderDays();renderPkgs();
+        log("[C] Loaded "+Object.keys(pkgs).length+" packages from packages.json","c");
+      }
+    }
+  }catch(e){log("[C] packages load error: "+e.message,"e");}
+
+  // If config.ini was empty but localStorage has SMS/FedEx settings, save them now
+  try{
+    var hasSms=smsSettings.phone||smsSettings.key;
+    var fi=document.getElementById("fedex-client-id");
+    var hasFedex=fi&&fi.value;
+    if((hasSms||hasFedex)&&useLocal){
+      await _saveConfig();
+      log("[C] Saved localStorage settings to config.ini","c");
+    }
+  }catch(e){}
+}
+
+async function _saveConfig(){
+  if(!useLocal)return;
+  try{
+    var fi=document.getElementById("fedex-client-id");
+    var fs=document.getElementById("fedex-client-secret");
+    await fetch(LOCAL+"/save-config",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+      phone:       smsSettings.phone||"",
+      textbelt_key:smsSettings.key||"",
+      discord_webhook:discordSettings.webhook||"",
+      fedex_id:    fi?fi.value:"",
+      fedex_secret:fs?fs.value:"",
+    })});
+  }catch(e){}
+}
+
+async function _savePackages(){
+  if(!useLocal)return;
+  try{
+    await fetch(LOCAL+"/save-packages",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({packages:pkgs})});
+  }catch(e){}
+}
+
+// ── FLASH CHECK INDICATOR ─────────────────────────────────────────
+// Track check results per package so renderPkgs can show indicators
+var _checkResults={};
+
+function showLoading(tn){
+  // Show animated hourglass while package is being checked
+  var rows=document.querySelectorAll(".srow");
+  rows.forEach(function(row){
+    var link=row.querySelector("a");
+    if(!link||link.textContent.replace(/[\s]/g,"")!==tn.replace(/[\s]/g,""))return;
+    var badge=row.querySelector(".badge-col");
+    if(!badge)return;
+    var old=row.querySelector(".chk-loading,.check-indicator,.retry-icon,.row-retry-btn");
+    if(old)old.remove();
+    var el=document.createElement("span");
+    el.className="chk-loading";
+    el.title="Checking...";
+    badge.appendChild(el);
+  });
+}
+function hideLoading(tn){
+  document.querySelectorAll(".chk-loading").forEach(function(el){
+    if(!el.closest||!el.closest(".srow"))return;
+    var link=el.closest(".srow").querySelector("a");
+    if(link&&link.textContent.replace(/[\s]/g,"")===tn.replace(/[\s]/g,""))el.remove();
+  });
+}
+var _retryQueue={};  // tn -> true means queued for retry
+
+function showRetryIcon(tn, spinning){
+  var rows=document.querySelectorAll(".srow");
+  rows.forEach(function(row){
+    var link=row.querySelector("a");
+    if(!link)return;
+    if(link.textContent.replace(/[\s]/g,"")!==tn.replace(/[\s]/g,""))return;
+    var old=row.querySelector(".retry-icon");
+    if(old)old.remove();
+    if(spinning===null)return; // remove only
+    var ic=document.createElement("span");
+    ic.className="retry-icon"+(spinning?" spinning":"");
+    ic.title=spinning?"Retrying...":"Queued for retry";
+    ic.textContent="↻";
+    var badge=row.querySelector(".badge-col");
+    if(badge)badge.appendChild(ic);
+  });
+}
+function clearRetryIcons(){
+  document.querySelectorAll(".retry-icon").forEach(function(el){el.remove();});
+  _retryQueue={};
+}
+
+function flashRow(tn, success){
+  _checkResults[tn] = success;
+  _updateRowIndicator(tn, success);
+}
+
+function _updateRowIndicator(tn, success, pendingRetry, retrySecsLeft){
+  var rows = document.querySelectorAll(".srow");
+  rows.forEach(function(row){
+    var link = row.querySelector("a");
+    if(!link) return;
+    var rowTn = link.textContent.replace(/[\s]/g,"");
+    var checkTn = tn.replace(/[\s]/g,"");
+    if(rowTn !== checkTn) return;
+    // Remove old indicators
+    row.querySelectorAll(".check-indicator,.row-retry-btn,.chk-loading").forEach(function(e){e.remove();});
+    var badge = row.querySelector(".badge-col");
+    if(!badge) return;
+    var ts=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",second:"2-digit"});
+    var wrap=document.createElement("span");
+    wrap.className="chk-tip";
+    var ind=document.createElement("span");
+    ind.className="check-indicator";
+    var tip=document.createElement("span");
+    tip.className="chk-tiptext";
+    if(pendingRetry){
+      // Will be retried — show orange clock icon
+      ind.textContent=" ⏸";
+      ind.style.cssText="font-size:13px;font-weight:700;margin-left:4px;color:#f59e0b";
+      tip.textContent="Update failed at "+ts+(retrySecsLeft?", retrying in ~"+retrySecsLeft+"s":"");
+    }else if(success){
+      ind.textContent=" ✓";
+      ind.style.cssText="font-size:13px;font-weight:700;margin-left:4px;color:#22c55e";
+      tip.textContent="Status updated at "+ts;
+    }else{
+      ind.textContent=" ✗";
+      ind.style.cssText="font-size:13px;font-weight:700;margin-left:4px;color:#ef4444";
+      tip.textContent="Update failed at "+ts;
+    }
+    wrap.appendChild(ind);
+    wrap.appendChild(tip);
+    badge.appendChild(wrap);
+    // Add manual retry button next to ✗ (not for pending-retry, which auto-retries)
+    if(!success&&!pendingRetry){
+      var btn=document.createElement("button");
+      btn.className="btn sm row-retry-btn";
+      btn.textContent="↺";
+      btn.title="Retry this package";
+      btn.style.cssText="margin-left:4px;padding:1px 5px;font-size:11px;color:#f59e0b;background:transparent;border:1px solid #f59e0b;border-radius:4px;cursor:pointer;";
+      btn.onclick=function(e){
+        e.stopPropagation();
+        btn.remove();
+        showLoading(tn);
+        checkOne(tn,getProxy(),150000).then(function(r){
+          hideLoading(tn);
+          flashRow(tn,!r.error);
+          if(r.changed)changeCount++;
+          renderPkgs();updateMetrics();saveStorage();
+        });
+      };
+      badge.appendChild(btn);
+    }
+  });
+}
+
+function clearCheckResults(){
+  _checkResults={};
+  document.querySelectorAll(".check-indicator").forEach(function(el){el.remove();});
+}
+
+// ── FEDEX API CREDS ───────────────────────────────────────────────
+function saveFedExCreds(){
+  var id=document.getElementById("fedex-client-id").value.trim();
+  var sec=document.getElementById("fedex-client-secret").value.trim();
+  localStorage.setItem("zxcv_fedex_id",id);
+  localStorage.setItem("zxcv_fedex_secret",sec);
+  var st=document.getElementById("fedex-creds-status");
+  if(id&&sec){st.textContent="Saved. Hit Test credentials to verify.";st.style.color="var(--text2)";}
+  else{st.textContent="";};
+}
+function clearFedExCreds(){
+  localStorage.removeItem("zxcv_fedex_id");
+  localStorage.removeItem("zxcv_fedex_secret");
+  document.getElementById("fedex-client-id").value="";
+  document.getElementById("fedex-client-secret").value="";
+  document.getElementById("fedex-creds-status").textContent="Cleared.";
+}
+function getFedExCreds(){
+  return{
+    clientId:localStorage.getItem("zxcv_fedex_id")||"",
+    clientSecret:localStorage.getItem("zxcv_fedex_secret")||""
+  };
+}
+async function testFedExCreds(){
+  var st=document.getElementById("fedex-creds-status");
+  var c=getFedExCreds();
+  if(!c.clientId||!c.clientSecret){st.textContent="Enter both Client ID and Secret first.";st.style.color="var(--red)";return;}
+  st.textContent="Testing...";st.style.color="var(--text2)";
+  try{
+    var r=await fetch(LOCAL+"/test-fedex-creds",{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({client_id:c.clientId,client_secret:c.clientSecret})
+    });
+    var d=await r.json();
+    if(d.ok){
+      st.textContent="✓ Credentials valid! Token expires in "+d.expires_in+"s. FedEx checks will now use the API.";
+      st.style.color="var(--green)";
+      log("FedEx API credentials verified ✓","s");
+    }else{
+      st.textContent="✗ "+d.error;st.style.color="var(--red)";
+    }
+  }catch(e){
+    st.textContent="✗ Server error: "+e.message;st.style.color="var(--red)";
+  }
+}
+function loadFedExCredsToInputs(){
+  var c=getFedExCreds();
+  if(c.clientId)document.getElementById("fedex-client-id").value=c.clientId;
+  if(c.clientSecret)document.getElementById("fedex-client-secret").value=c.clientSecret;
+  if(c.clientId&&c.clientSecret){
+    document.getElementById("fedex-creds-status").textContent="Credentials loaded from storage.";
+  }
+}
+
+// ── INIT ──────────────────────────────────────────────────────────
+(function(){
+  // Apply saved theme — dark is default
+  var saved=localStorage.getItem("fx_theme");
+  if(saved==="light"){document.body.classList.add("light");document.getElementById("theme-btn").textContent="\u263d Dark"}
+  loadStorage();
+  document.getElementById("notif-banner").classList.add("show");
+  checkLocalServer(); // runs immediately, triggers _loadPersistedData if server is up
+  // Also try loading after 1s delay in case server was already connected
+  setTimeout(function(){
+    if(useLocal&&!_persistLoaded){
+      _persistLoaded=true;
+      _loadPersistedData();
+    }
+  }, 1000);
+  loadFedExCredsToInputs();
+  updateCountdowns();
+  setInterval(updateCountdowns,30000);
+  scheduleAll();
+  refreshPreview();
+  updateSMSStatus();
+})();
+
+function toggleTheme(){
+  var isLight=document.body.classList.toggle("light");
+  document.getElementById("theme-btn").textContent=isLight?"\u263d Dark":"\u2600 Light";
+  localStorage.setItem("fx_theme",isLight?"light":"dark");
+}
+
+// ── TABS ──────────────────────────────────────────────────────────
+function switchTab(el){
+  var t=el.getAttribute("data-tab");
+  document.querySelectorAll(".tab").forEach(function(e){e.classList.remove("active")});
+  document.querySelectorAll(".sec").forEach(function(e){e.classList.remove("active")});
+  el.classList.add("active");
+  document.getElementById("sec-"+t).classList.add("active");
+  if(t==="packages"){renderDays();renderPkgs()}
+  if(t==="schedule"){updateScope()}
+  if(t==="sms"){refreshPreview()}
+}
+
+// ── STORAGE ───────────────────────────────────────────────────────
+function saveStorage(){
+  try{
+    localStorage.setItem("fx_pkgs",JSON.stringify(pkgs));
+    localStorage.setItem("fx_sms",JSON.stringify(smsSettings));
+    localStorage.setItem("fx_discord",JSON.stringify(discordSettings));
+  }catch(e){}
+  _savePackages(); // persist to packages.json
+}
+function loadStorage(){
+  try{
+    var p=localStorage.getItem("fx_pkgs");
+    if(p){pkgs=JSON.parse(p);updateMetrics();renderDays();renderPkgs()}
+    var s=localStorage.getItem("fx_sms");
+    if(s){
+      smsSettings=JSON.parse(s);
+      document.getElementById("sms-phone").value=smsSettings.phone||"";
+      document.getElementById("sms-key").value=smsSettings.key||"textbelt";
+    }
+    var dw=localStorage.getItem("fx_discord");
+    if(dw){
+      discordSettings=JSON.parse(dw);
+      var dwEl=document.getElementById("discord-webhook");
+      if(dwEl&&discordSettings.webhook)dwEl.value=discordSettings.webhook;
+      var ddot=document.getElementById("discorddot");
+      if(ddot&&discordSettings.webhook)ddot.style.display="";
+    }
+  }catch(e){}
+}
+
+// ── FILTER / SORT ─────────────────────────────────────────────────
+function setFilter(f,el){
+  filter=f;
+  document.querySelectorAll(".pill").forEach(function(p){p.classList.remove("active")});
+  el.classList.add("active");
+  renderPkgs();
+}
+function activateTodayFilter(){
+  filter="today";
+  document.querySelectorAll(".pill").forEach(function(p){p.classList.remove("active")});
+  var todayPill=document.querySelector(".pill[data-filter=today]");
+  if(todayPill)todayPill.classList.add("active");
+  renderPkgs();
+}
+// ── CARRIER DETECTION ─────────────────────────────────────────────
+function detectCarrier(tn){
+  tn=(tn||"").trim().toUpperCase();
+  if(tn.startsWith("1Z")) return "ups";
+  if(/^(94|93|92|95)\d{18,20}$/.test(tn)) return "usps";
+  if(/^(70|71|73|77|28|23)\d{18}$/.test(tn)) return "usps";
+  if(/^[A-Z]{2}\d{9}US$/.test(tn)) return "usps";
+  if(/^E[A-Z]\d{9}US$/.test(tn)) return "usps";
+  if(tn.length===22&&/^\d+$/.test(tn)) return "usps";
+  if(tn.length===20&&/^\d+$/.test(tn)&&(tn.startsWith("9")||tn.startsWith("8"))) return "usps";
+  return "fedex";
+}
+function getTrackingUrl(tn,carrier){
+  if(carrier==="ups") return "https://www.ups.com/track?tracknum="+tn+"&requester=ST/trackdetails";
+  if(carrier==="usps") return "https://tools.usps.com/go/TrackConfirmAction?tLabels="+tn;
+  return "https://www.fedex.com/fedextrack/?tracknumbers="+tn;
+}
+function parseCarrierStatus(html,carrier){
+  if(carrier==="ups"){
+    if(/delivered/i.test(html)) return "Delivered";
+    if(/out for delivery/i.test(html)) return "Out for delivery";
+    if(/in transit/i.test(html)) return "On the way";
+    if(/picked up|origin scan/i.test(html)) return "Picked up";
+    if(/label created|order processed/i.test(html)) return "Label created";
+    if(/exception/i.test(html)) return "Exception";
+  }else if(carrier==="usps"){
+    if(/delivered/i.test(html)) return "Delivered";
+    if(/out for delivery/i.test(html)) return "Out for delivery";
+    if(/in transit|arrived/i.test(html)) return "On the way";
+    if(/acceptance|usps in possession/i.test(html)) return "Picked up";
+    if(/label created|pre-shipment/i.test(html)) return "Label created";
+    if(/alert|exception/i.test(html)) return "Exception";
+  }else{
+    if(/delivered/i.test(html)) return "Delivered";
+    if(/out for delivery/i.test(html)) return "Out for delivery";
+    if(/on the way|in transit/i.test(html)) return "On the way";
+    if(/picked up/i.test(html)) return "Picked up";
+    if(/label created|shipment information/i.test(html)) return "Label created";
+    if(/exception|delay/i.test(html)) return "Exception";
+  }
+  return null;
+}
+
+// ── PROXIES ───────────────────────────────────────────────────────
+function parseProxy(line){
+  var p=line.trim().split(":");
+  if(p.length>=4) return{host:p[0],port:p[1],user:p[2],pass:p.slice(3).join(":"),auth:"up",status:"idle",err:null,rtt:null};
+  if(p.length===2) return{host:p[0],port:p[1],user:null,pass:null,auth:"ip",status:"idle",err:null,rtt:null};
+  return null;
+}
+async function loadProxies(){
+  var raw=document.getElementById("proxy-input").value.trim();
+  if(!raw)return;
+  proxies=raw.split("\n").map(function(l){return l.trim()}).filter(Boolean).map(parseProxy).filter(Boolean);
+  pidx=0;
+  log("Loaded "+proxies.length+" proxies");
+  renderProxies();
+  document.getElementById("pbadge").textContent=proxies.length?"("+proxies.length+")":"";
+  // Sync to local server so it can actually route through them
+  if(useLocal){
+    try{
+      var r=await fetch(LOCAL+"/load-proxies",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({proxies:raw})});
+      var d=await r.json();
+      log("Synced "+d.loaded+" proxies to local server","s");
+      // Re-check server status to update proxy count
+      checkLocalServer();
+    }catch(e){log("Could not sync proxies to server: "+e.message,"e");}
+  }
+}
+function removeFailingFor(carrier){
+  var before=proxies.length;
+  proxies=proxies.filter(function(p){
+    if(carrier==="all")return p.status==="ok"||p.status==="idle";
+    if(!p.carriers||!p.carriers[carrier])return true; // untested, keep
+    return p.carriers[carrier].status!=="fail";
+  });
+  var removed=before-proxies.length;
+  log("Removed "+removed+" proxies failing "+(carrier==="all"?"any carrier":carrier.toUpperCase()));
+  if(useLocal){
+    var raw=proxies.map(function(p){return p.user?p.host+":"+p.port+":"+p.user+":"+p.pass:p.host+":"+p.port}).join("\n");
+    fetch(LOCAL+"/load-proxies",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({proxies:raw})});
+  }
+  renderProxies();
+}
+function clearProxies(){
+  proxies=[];
+  document.getElementById("plist-card").style.display="none";
+  document.getElementById("pbadge").textContent="";
+  log("Proxies cleared");
+}
+function getProxy(){
+  if(!proxies.length)return null;
+  var ok=proxies.filter(function(p){return p.status==="ok"});
+  var pool=ok.length?ok:proxies;
+  var p=pool[pidx%pool.length];
+  pidx++;
+  return p;
+}
+function buildURL(target,proxy){
+  if(!proxy)return PROXY_BASE+encodeURIComponent(target);
+  var ps="http://";
+  if(proxy.user)ps+=encodeURIComponent(proxy.user)+":"+encodeURIComponent(proxy.pass)+"@";
+  ps+=proxy.host+":"+proxy.port;
+  return PROXY_BASE+encodeURIComponent(target)+"&proxy="+encodeURIComponent(ps);
+}
+async function fetchV(url,ms){
+  var t0=Date.now();
+  try{
+    var ctrl=new AbortController();
+    var tid=setTimeout(function(){ctrl.abort()},ms);
+    var res=await fetch(url,{signal:ctrl.signal});
+    clearTimeout(tid);
+    var elapsed=Date.now()-t0;
+    var text="";
+    try{text=await res.text()}catch(e){text="[unreadable body]"}
+    return{ok:res.ok,status:res.status,text:text,elapsed:elapsed,error:null};
+  }catch(err){
+    var elapsed=Date.now()-t0;
+    var msg="";
+    if(err.name==="AbortError"||err.name==="TimeoutError") msg="Timeout after "+ms+"ms";
+    else if(err.name==="TypeError") msg="Network/CORS block: "+err.message;
+    else msg=err.name+": "+err.message;
+    return{ok:false,status:null,text:null,elapsed:elapsed,error:msg};
+  }
+}
+async function testProxies(){
+  if(!proxies.length){log("No proxies loaded");return}
+  if(!useLocal){log("Local server not connected — start zxcv-proxy-server.py first","e");return}
+
+  // Mark all as testing
+  proxies.forEach(function(p){p.status="active";p.err=null;p.rtt=null;p.carriers={};});
+  renderProxies();
+
+  var carriers=["fedex","ups","usps"].filter(function(c){
+    var cb=document.getElementById("test-carrier-"+c);
+    return !cb||cb.checked;
+  });
+  if(!carriers.length){log("Select at least one carrier to test","e");return}
+
+  var estSecs = Math.ceil(proxies.length / 200 * 7); // 200 parallel workers
+  log("Testing "+proxies.length+" proxies × "+carriers.length+" carrier"+(carriers.length!==1?"s":"")+" (~"+estSecs+"s)","c");
+  log("Step 1: Syncing "+proxies.length+" proxies to server...","c");
+
+  try{
+    var raw=proxies.map(function(p){return p.user?p.host+":"+p.port+":"+p.user+":"+p.pass:p.host+":"+p.port}).join("\n");
+    var syncResp=await fetch(LOCAL+"/load-proxies",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({proxies:raw}),signal:AbortSignal.timeout(15000)});
+    if(!syncResp.ok){log("Sync failed: HTTP "+syncResp.status,"e");return;}
+    var syncData=await syncResp.json();
+    log("Step 2: Synced "+syncData.loaded+" proxies. Sending test request to server...","c");
+
+    var resp=await fetch(LOCAL+"/test-proxies",{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({carriers:carriers}),
+      signal:AbortSignal.timeout(30000) // 30s — server finishes in ~12s
+    });
+    log("Got response from server, parsing results...","c");
+    if(!resp.ok){
+      var errText=await resp.text().catch(function(){return "unknown"});
+      log("Test endpoint returned HTTP "+resp.status+": "+errText.slice(0,200),"e");
+      return;
+    }
+    var data=await resp.json();
+    if(data.error){log("Server error: "+data.error,"e");return;}
+    log("Received "+data.results.length+" results, rendering...","c");
+
+    var resultMap={};
+    data.results.forEach(function(r){resultMap[r.host+":"+r.port]=r;});
+    proxies.forEach(function(p){
+      var key=p.host+":"+p.port;
+      var r=resultMap[key];
+      if(r){p.status=r.status;p.err=r.error;p.rtt=r.rtt;p.carriers=r.carriers||{};}
+      else{p.status="idle";}
+    });
+    renderProxies();
+
+    var fedexFail=carriers.includes("fedex")?data.results.filter(function(r){return r.carriers&&r.carriers.fedex&&r.carriers.fedex.status==="fail"}).length:null;
+    var upsFail=carriers.includes("ups")?data.results.filter(function(r){return r.carriers&&r.carriers.ups&&r.carriers.ups.status==="fail"}).length:null;
+    var uspsFail=carriers.includes("usps")?data.results.filter(function(r){return r.carriers&&r.carriers.usps&&r.carriers.usps.status==="fail"}).length:null;
+    var parts=["[C] Test done: "+data.ok+"/"+data.total+" working"];
+    if(fedexFail!==null)parts.push("FedEx ✗: "+fedexFail);
+    if(upsFail!==null)parts.push("UPS ✗: "+upsFail);
+    if(uspsFail!==null)parts.push("USPS ✗: "+uspsFail);
+    log(parts.join(" | "),"c");
+    return;
+  }catch(e){
+    if(e.name==="TimeoutError"||e.name==="AbortError"){
+      log("Proxy test timed out (5 min limit). Server may still be running — check server terminal for progress.","e");
+    }else{
+      log("Proxy test error: "+e.name+": "+e.message,"e");
+    }
+    proxies.forEach(function(p){if(p.status==="active")p.status="idle";});
+    renderProxies();
+  }
+  if(false){ // old browser fallback — disabled, local server required
+  log("Testing "+proxies.length+" proxies via browser (CORS limited \u2014 run local server for real results)");
+  proxies.forEach(function(p){p.status="idle";p.err=null;p.rtt=null});
+  for(var i=0;i<proxies.length;i++){
+    proxies[i].status="active";
+    renderProxies();
+    var url=buildURL(turl,proxies[i]);
+    var r=await fetchV(url,12000);
+    proxies[i].rtt=r.elapsed;
+    if(r.error){
+      proxies[i].status="fail";
+      proxies[i].err=r.error;
+    }else if(!r.ok){
+      proxies[i].status="fail";
+      proxies[i].err="HTTP "+r.status+(r.text?" — "+r.text.slice(0,100).replace(/\s+/g," "):"");
+    }else if(!r.text||r.text.length<100){
+      proxies[i].status="fail";
+      proxies[i].err="Response too short ("+((r.text||"").length)+" bytes) — likely blocked or rate limited";
+    }else{
+      proxies[i].status="ok";
+      proxies[i].err=null;
+    }
+    renderProxies();
+    await sleep(150);
+  }
+  var ok=proxies.filter(function(p){return p.status==="ok"}).length;
+  log("Proxy test done: "+ok+"/"+proxies.length+" working");
+  } // end if(false)
+}
+function renderProxies(){
+  var card=document.getElementById("plist-card");
+  var list=document.getElementById("plist");
+  if(!proxies.length){card.style.display="none";return}
+  card.style.display="block";
+  var ok=proxies.filter(function(p){return p.status==="ok"}).length;
+  var fail=proxies.filter(function(p){return p.status==="fail"}).length;
+  var idle=proxies.filter(function(p){return p.status==="idle"}).length;
+  document.getElementById("pstats").textContent=ok+" ok \u00b7 "+fail+" failed \u00b7 "+idle+" untested";
+  var vis=proxies.filter(function(p){
+    if(pfilt==="ok") return p.status==="ok";
+    if(pfilt==="fail") return p.status==="fail";
+    if(pfilt==="idle") return p.status==="idle";
+    return true;
+  });
+  list.innerHTML=vis.map(function(p){
+    var ri=proxies.indexOf(p)+1;
+    var cls=p.status==="ok"?"pok":p.status==="fail"?"pfail":p.status==="active"?"pact":"pidle";
+    var icon=p.status==="ok"?"\u2713 ok":p.status==="fail"?"\u2717 fail":p.status==="active"?"\u2192 checking":"\u00b7 idle";
+    var auth=p.auth==="up"?"(user:pass)":"(ip-auth)";
+    var rtt=p.rtt?p.rtt+"ms":"";
+    var errLine=p.err?'<div class="perr">\u21b3 '+p.err+'</div>':"";
+    return'<div class="prow"><div class="paddr"><div class="paddr-m">'+ri+'. '+p.host+':'+p.port+'</div><div class="pmeta">'+auth+(rtt?" \u00b7 "+rtt:"")+'</div>'+errLine+'</div><span class="psl '+cls+'">'+icon+'</span></div>';
+  }).join("");
+}
+function exportOkProxies(){
+  var ok=proxies.filter(function(p){return p.status==="ok"});
+  if(!ok.length){alert("No working proxies.");return}
+  var lines=ok.map(function(p){return p.user?p.host+":"+p.port+":"+p.user+":"+p.pass:p.host+":"+p.port});
+  dlText(lines.join("\n"),"working-proxies.txt");
+}
+
+// ── CSV IMPORT ────────────────────────────────────────────────────
+function handleCSV(e){
+  var file=e.target.files[0];if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(ev){
+    var lines=ev.target.result.split("\n");
+    var raw=lines[0].replace(/^\uFEFF/,""); // strip BOM
+    var headers=parseCSVLine(raw).map(function(h){return h.trim();});
+    var ti  =headers.findIndex(function(h){return h==="Tracking Number"});
+    var si  =headers.findIndex(function(h){return h.startsWith("Status")});
+    var di  =headers.findIndex(function(h){return h.startsWith("Scheduled delivery date")});
+    var wi  =headers.findIndex(function(h){return h==="Estimated between.1"});
+    var shi =headers.findIndex(function(h){return /shipper company/i.test(h)});
+    var shni=headers.findIndex(function(h){return /shipper name/i.test(h)});
+    var sci =headers.findIndex(function(h){return /shipper city/i.test(h)});
+    var ssti=headers.findIndex(function(h){return /shipper state/i.test(h)});
+    var added=0,skipped=0,updated=0;
+    var SKIP_STATUSES=/^(delivered|cancelled|canceled|not found)/i;
+    for(var i=1;i<lines.length;i++){
+      var cols=parseCSVLine(lines[i]);
+      if(!cols[ti])continue;
+      var tn=cols[ti].trim();
+      if(!tn||tn.length<8)continue;
+      var csvStatus=(cols[si]||"").trim();
+      // Skip delivered/cancelled rows
+      if(SKIP_STATUSES.test(csvStatus)){skipped++;continue;}
+      var eta=(cols[di]||"").trim();
+      var win=(cols[wi]||"").trim();
+      var shipper=(shi>=0?(cols[shi]||"").trim():"")||(shni>=0?(cols[shni]||"").trim():"");
+      var _cityVal=sci>=0?(cols[sci]||"").trim():"";
+      var _stateVal=ssti>=0?(cols[ssti]||"").trim():"";
+      var city=_cityVal+(_stateVal?", "+_stateVal:"");
+      if(!pkgs[tn]){
+        pkgs[tn]={status:"Unknown",eta:eta,win:win,hist:[],checked:null,lastError:false,
+                  carrier:detectCarrier(tn),shipper:shipper,city:city};
+        added++;
+      }else{
+        if(eta&&!pkgs[tn].eta)pkgs[tn].eta=eta;
+        if(win&&!pkgs[tn].win)pkgs[tn].win=win;
+        if(shipper&&!pkgs[tn].shipper)pkgs[tn].shipper=shipper;
+        if(city&&!pkgs[tn].city)pkgs[tn].city=city;
+        updated++;
+      }
+    }
+    log("CSV import: +"+added+" new, "+updated+" updated, "+skipped+" skipped (delivered/cancelled)","s");
+    updateMetrics();renderDays();renderPkgs();updateScope();saveStorage();
+    document.getElementById("droplabel").textContent=file.name+" \u2713";
+  };
+  reader.readAsText(file);
+}
+function parseCSVLine(line){
+  var res=[],cur="",inQ=false;
+  for(var i=0;i<line.length;i++){
+    if(line[i]==='"')inQ=!inQ;
+    else if(line[i]===","&&!inQ){res.push(cur);cur=""}
+    else cur+=line[i];
+  }
+  res.push(cur);return res;
+}
+function loadManual(){
+  var raw=document.getElementById("manual").value.trim();if(!raw)return;
+  var added=0;
+  raw.split("\n").map(function(l){return l.trim()}).filter(function(l){return l.length>6}).forEach(function(tn){
+    if(!pkgs[tn]){pkgs[tn]={status:"Unknown",eta:"",win:"",hist:[],checked:null,errs:[],carrier:detectCarrier(tn)};added++}
+  });
+  log("Added "+added+" tracking numbers");
+  updateMetrics();renderDays();renderPkgs();updateScope();saveStorage();
+  document.getElementById("manual").value="";
+}
+function deletePkg(tn, e){
+  if(e)e.stopPropagation();
+  if(!confirm("Remove "+tn+" from tracker?"))return;
+  delete pkgs[tn];
+  updateMetrics();renderDays();renderPkgs();saveStorage();
+  log("Removed "+tn);
+}
+function clearDelivered(){
+  var b=Object.keys(pkgs).length;
+  Object.keys(pkgs).forEach(function(tn){
+    var s=pkgs[tn].status||"";
+    // Remove any form of delivered: "Delivered", "Delivered on ...", "Cancelled", "Not found"
+    if(s==="Delivered"||s.startsWith("Delivered on ")||s==="Cancelled"||s==="Not found")
+      delete pkgs[tn];
+  });
+  var a=Object.keys(pkgs).length;
+  log("Removed "+(b-a)+" delivered/completed packages");
+  updateMetrics();renderDays();renderPkgs();saveStorage();
+}
+function resetStatuses(){
+  if(!confirm("Reset all package statuses to Unknown? They will be re-checked on next run."))return;
+  Object.keys(pkgs).forEach(function(tn){
+    pkgs[tn].status="Unknown";
+    pkgs[tn].lastError=false;
+    pkgs[tn].hist=pkgs[tn].hist||[];
+  });
+  updateMetrics();renderDays();renderPkgs();saveStorage();
+  log("All statuses reset to Unknown — hit Check now to re-check","s");
+}
+function clearAll(){
+  if(!confirm("Clear all "+Object.keys(pkgs).length+" packages?"))return;
+  pkgs={};
+  updateMetrics();renderDays();renderPkgs();saveStorage();
+  log("All packages cleared");
+}
+
+// ── CHECK ENGINE ──────────────────────────────────────────────────
+var _checkController=null;
+function stopCheck(){
+  stopReq=true;
+  if(_checkController){_checkController.abort();_checkController=null;}
+  log("Stop requested — cancelling in-flight requests...","e");
+}
+async function recheckAll(){
+  var allKeys=Object.keys(pkgs);
+  if(!allKeys.length){log("No packages loaded.");return}
+  // Recheck all except delivered/cancelled/not-found
+  var toCheck=allKeys.filter(function(tn){return!isSkipped(pkgs[tn].status)});
+  if(!toCheck.length){log("All packages delivered — nothing to recheck.");return}
+  log("Rechecking "+toCheck.length+" packages (skipping "+SKIP.size+" delivered/cancelled)...");
+  await checkNow(toCheck);
+}
+async function retryFailed(){
+  var failed=Object.keys(pkgs).filter(function(tn){
+    return pkgs[tn].lastError||(pkgs[tn].status==="Unknown"&&pkgs[tn].checked);
+  });
+  if(!failed.length){log("No failed packages to retry.");return}
+  log("Retrying "+failed.length+" failed package"+(failed.length!==1?"s":"")+"...");
+  // Clear lastError so they get picked up
+  failed.forEach(function(tn){pkgs[tn].lastError=false});
+  var retryBtn=document.getElementById("retry-btn");
+  if(retryBtn)retryBtn.style.display="none";
+  await checkNow(failed);
+}
+async function checkNow(overrideKeys){
+  var allKeys=Object.keys(pkgs);
+  if(!allKeys.length){log("No packages to check.");return}
+  var now=Date.now();
+  var oneHour=60*60*1000;
+  var toCheck;
+  if(overrideKeys){
+    // explicit list passed in (retryFailed / recheckAll)
+    toCheck=overrideKeys;
+  }else{
+    // Default "Check now":
+    // - Skip Delivered/Cancelled/Not found
+    // - Skip packages checked within the last hour UNLESS they errored or are Unknown
+    toCheck=allKeys.filter(function(tn){
+      if(isSkipped(pkgs[tn].status)) return false;
+      var lastChecked=pkgs[tn].checked?new Date(pkgs[tn].checked).getTime():0;
+      var stale=(now-lastChecked)>=oneHour;
+      var needsRetry=pkgs[tn].lastError||(pkgs[tn].status==="Unknown"&&pkgs[tn].checked);
+      return stale||needsRetry;
+    });
+  }
+  var skipped=overrideKeys?0:allKeys.length-toCheck.length;
+  var skipReasons=[];
+  var deliveredCount=allKeys.filter(function(tn){return isSkipped(pkgs[tn].status)}).length;
+  var freshCount=allKeys.length-deliveredCount-toCheck.length;
+  if(deliveredCount>0)skipReasons.push(deliveredCount+" delivered/done");
+  if(freshCount>0)skipReasons.push(freshCount+" checked <1hr ago");
+  if(!toCheck.length){
+    log("Nothing to check ("+skipReasons.join(", ")+"). Use Recheck all to force.");
+    return;
+  }
+  stopReq=false;
+  _checkController=new AbortController();
+  clearCheckResults();
+  clearRetryIcons();
+  var concur=parseInt(document.getElementById("concur").value)||3;
+  var delay=parseInt(document.getElementById("rdelay").value)||350;
+  var total=toCheck.length,done=0,changed=0,errors=0;
+  checkStart=Date.now();
+  document.getElementById("check-btn").style.display="none";
+  document.getElementById("stop-btn").style.display="";
+  document.getElementById("pwrap").classList.add("show");
+  var ub=document.getElementById("update-banner");
+  if(ub){ub.className="update-banner updating";ub.textContent="Updating\u2026 checking "+total+" packages"}
+  updProg(0,total,0,0,skipped,"");
+  var _dlv=allKeys.filter(function(tn){return isSkipped(pkgs[tn].status)}).length;
+  var _fresh=overrideKeys?0:(allKeys.length-_dlv-total);
+  var _skipMsg=[];
+  if(_dlv>0)_skipMsg.push(_dlv+" delivered");
+  if(_fresh>0)_skipMsg.push(_fresh+" checked recently");
+  log("Starting: "+total+" to check"+((_skipMsg.length>0)?", skipping: "+_skipMsg.join(", "):""));
+  var idx=0;
+  async function worker(){
+    while(idx<toCheck.length&&!stopReq){
+      var tn=toCheck[idx++];
+      var proxy=getProxy();
+      updProg(done,total,changed,errors,skipped,tn);
+      showLoading(tn);
+      var r=await checkOne(tn,proxy,120000);
+      hideLoading(tn);
+      flashRow(tn, !r.error);
+      if(r.changed){changed++;changeCount++}
+      if(r.error)errors++;
+      done++;
+      updProg(done,total,changed,errors,skipped,idx<toCheck.length?toCheck[idx]:"");
+      updateMetrics();
+      await sleep(delay);
+    }
+  }
+  var workers=[];
+  for(var i=0;i<concur;i++)workers.push(worker());
+  await Promise.all(workers);
+
+  // Auto-retry failed packages with 2x timeout and a different proxy
+  if(!stopReq){
+    var failedNow=toCheck.filter(function(tn){return pkgs[tn]&&pkgs[tn].lastError});
+    if(failedNow.length>0){
+      log("Auto-retrying "+failedNow.length+" failed package"+(failedNow.length!==1?"s":"")+" with longer timeout...");
+      // Show pending-retry indicator for all queued packages
+      failedNow.forEach(function(tn){
+        _retryQueue[tn]=true;
+        _checkResults[tn]=false;
+        _updateRowIndicator(tn,false,true,"soon"); // ⏸ pending retry
+      });
+      log("Retrying "+failedNow.length+" failed package"+(failedNow.length!==1?"s":"")+" (⏸ icon = waiting, ⏳ = retrying)");
+      var ridx=0;
+      async function retryWorker(){
+        while(ridx<failedNow.length&&!stopReq){
+          var tn=failedNow[ridx++];
+          if(!pkgs[tn])continue;
+          // Pick a different proxy than was used
+          var rp=getProxy();
+          showRetryIcon(tn,true);
+          showLoading(tn);
+          var rr=await checkOne(tn,rp,150000); // retry: 150s frontend, server waits 90s
+          hideLoading(tn);
+          showRetryIcon(tn,null); // remove icon
+          delete _retryQueue[tn];
+          flashRow(tn,!rr.error);
+          if(rr.changed){changed++;changeCount++;}
+          if(!rr.error)errors=Math.max(0,errors-1);
+          renderPkgs();updateMetrics();
+          await sleep(delay);
+        }
+      }
+      var rworkers=[];
+      for(var i=0;i<Math.min(concur,failedNow.length);i++)rworkers.push(retryWorker());
+      await Promise.all(rworkers);
+      clearRetryIcons();
+    }
+  }
+
+  var now=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
+  document.getElementById("last-check").textContent="Last checked "+now+" \u2014 "+done+" checked, "+changed+" changed, "+skipped+" skipped";
+  if(stopReq)log("Stopped at "+done+"/"+total);
+  else log("Done \u2014 "+changed+" change"+(changed!==1?"s":"")+", "+errors+" error"+(errors!==1?"s":"")+", "+skipped+" delivered skipped");
+  renderPkgs();renderDays();updateScope();saveStorage();
+  checkOfdStart(); // start live OFD tracking if needed
+  _checkController=null;
+  document.getElementById("check-btn").style.display="";
+  document.getElementById("stop-btn").style.display="none";
+  var failedCount=Object.values(pkgs).filter(function(p){return p.lastError||(p.status==="Unknown"&&p.checked)}).length;
+  var retryBtn=document.getElementById("retry-btn");
+  if(retryBtn)retryBtn.style.display=failedCount>0?"":"none";
+  if(failedCount>0&&retryBtn)retryBtn.textContent="Retry failed ("+failedCount+")";
+  setTimeout(function(){document.getElementById("pwrap").classList.remove("show")},5000);
+  var ub2=document.getElementById("update-banner");
+  if(ub2){
+    var doneTime=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
+    ub2.className="update-banner done";
+    ub2.textContent="Update completed at "+doneTime+"! "+changed+" change"+(changed!==1?"s":"")+" found, "+done+" packages checked.";
+    setTimeout(function(){if(ub2)ub2.className="update-banner"},12000);
+  }
+  if(changed>0&&notifGranted)new Notification("zxcv Package Tracker",{body:changed+" status change"+(changed!==1?"s":"")+" found"});
+}
+async function checkOne(tn,proxy,timeoutMs){
+  timeoutMs=timeoutMs||120000;
+  try{
+    var ns=pkgs[tn].status;
+    var carrier=pkgs[tn].carrier||detectCarrier(tn);
+    pkgs[tn].carrier=carrier;
+    if(useLocal){
+      var resp=await fetch(LOCAL+"/check",{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify((function(){
+          var body={tracking:tn,carrier:carrier};
+          if(carrier==="fedex"){var c=getFedExCreds();if(c.clientId&&c.clientSecret){body.fedex_client_id=c.clientId;body.fedex_client_secret=c.clientSecret;}}
+          if(timeoutMs>300000)body.slow_mode=true; // retry pass — tell server to wait longer
+          return body;
+        })()),
+        signal:(_checkController?_checkController.signal:AbortSignal.timeout(timeoutMs))
+      });
+      var d=await resp.json();
+      // Handle UPS→USPS handoff
+      if(d.usps_handoff){
+        var usps_tn=d.usps_handoff;
+        log("[UPS→USPS] "+tn+" handed off to USPS. New tracking: "+usps_tn,"c");
+        if(!pkgs[usps_tn]){
+          pkgs[usps_tn]={status:"Unknown",carrier:"usps",eta:"",win:"",checked:null,lastError:false,hist:[]};
+          log("  Added USPS tracking "+usps_tn+" automatically","s");
+        }
+        renderPkgs();saveStorage();
+      }
+      // Store shipper info if returned
+      if(d.shipper&&!pkgs[tn].shipper)pkgs[tn].shipper=d.shipper;
+      if(d.shipper_city){
+        var loc=(d.shipper_city||"")+(d.shipper_state?", "+d.shipper_state:"");
+        if(loc&&!pkgs[tn].city)pkgs[tn].city=loc;
+      }
+      logVerbose(tn,d);
+      if(d.page_text_snippet){
+        var textType=d.status?"info":"e";
+        log("  PAGE TEXT ["+tn+"]: "+d.page_text_snippet,textType);
+      }
+      if(d.error){pkgs[tn].checked=new Date().toISOString();pkgs[tn].lastError=true;return{changed:false,error:true}}
+      if(!d.status){pkgs[tn].checked=new Date().toISOString();pkgs[tn].lastError=true;return{changed:false,error:true}}
+      if(d.status)ns=d.status;
+      if(d.carrier)pkgs[tn].carrier=d.carrier;
+      if(d.eta)pkgs[tn].eta=d.eta;
+      if(d.win)pkgs[tn].win=d.win;
+    }else{
+      // Browser fallback — route to correct carrier URL
+      var trackUrl=getTrackingUrl(tn,carrier);
+      var url=buildURL(trackUrl,proxy);
+      var r=await fetchV(url,14000);
+      if(r.error){log("ERR "+tn+" \u2014 "+r.error,"e");return{changed:false,error:true}}
+      if(!r.ok){log("ERR "+tn+" \u2014 HTTP "+r.status,"e");return{changed:false,error:true}}
+      var parsed=parseCarrierStatus(r.text||"",carrier);
+      if(parsed)ns=parsed;
+    }
+    var prev=pkgs[tn].status;
+    pkgs[tn].status=ns;
+    pkgs[tn].checked=new Date().toISOString();
+    // If status is still Unknown after a real check attempt, flag for retry
+    pkgs[tn].lastError=(ns==="Unknown");
+    if(ns!==prev&&prev!=="Unknown"){
+      pkgs[tn].hist=pkgs[tn].hist||[];
+      pkgs[tn].hist.push({from:prev,to:ns,at:new Date().toLocaleString()});
+      log("CHANGED "+tn+": "+prev+" \u2192 "+ns,"c");
+      if(notifGranted)new Notification("Package: "+tn,{body:prev+" \u2192 "+ns});
+      return{changed:true,error:false};
+    }
+    return{changed:false,error:false};
+  }catch(err){log("ERR "+tn+" \u2014 "+err.message,"e");return{changed:false,error:true}}
+}
+function updProg(done,total,changed,errors,skipped,cur){
+  var ub=document.getElementById("update-banner");
+  if(ub&&ub.classList.contains("updating")&&done>0){
+    var pct=Math.round(done/total*100);
+    ub.textContent="Updating\u2026 "+done+"/"+total+" ("+pct+"%) \u2014 "+changed+" changed, "+errors+" errors";
+  }
+  var pct=total>0?Math.round(done/total*100):0;
+  document.getElementById("pfill").style.width=pct+"%";
+  document.getElementById("pcount").textContent=done+" / "+total+" ("+pct+"%)";
+  document.getElementById("pok").textContent=Math.max(0,done-changed-errors)+" unchanged";
+  document.getElementById("pchg").textContent=changed+" changed";
+  document.getElementById("perr").textContent=errors+" errors";
+  document.getElementById("pskip").textContent=skipped+" skipped";
+  document.getElementById("pcur").textContent=cur?"\u2192 "+cur:"";
+  if(done>0&&checkStart){
+    var el=Date.now()-checkStart;
+    var rate=done/el;
+    var rem=(total-done)/rate;
+    var m=Math.floor(rem/60000);
+    var s=Math.floor((rem%60000)/1000);
+    document.getElementById("peta").textContent="ETA "+(m>0?m+"m ":"")+s+"s";
+  }
+}
+
+// ── RENDER ────────────────────────────────────────────────────────
+function renderDays(){
+  var el=document.getElementById("day-grid");
+  var today=todayCST();
+  var byDate={};
+  Object.values(pkgs).forEach(function(p){
+    if(isSkipped(p.status))return;
+    var k=p.eta||"TBD";
+    if(!byDate[k])byDate[k]={count:0,wins:new Set()};
+    byDate[k].count++;
+    if(p.win)byDate[k].wins.add(p.win);
+  });
+  var keys=Object.keys(byDate).sort(function(a,b){
+    if(a==="TBD")return 1;if(b==="TBD")return-1;
+    return new Date(a)-new Date(b);
+  });
+  if(!keys.length){el.style.display="none";return}
+  el.style.display="flex";
+  el.innerHTML=keys.map(function(dk){
+    var g=byDate[dk];
+    var dd=dk!=="TBD"?new Date(dk):null;
+    var isT=dd&&sameDay(dd,today);
+    var isTom=dd&&isTomorrow(dd,today);
+    var lbl=isT?"Today":isTom?"Tomorrow":dk==="TBD"?"TBD":fmtEtaWithDay(dk);
+    var wins=Array.from(g.wins);
+    var sub=wins.length?wins[0]:"packages";
+    var clickFn=isT?"activateTodayFilter()":"filterDate('"+dk+"')";
+    return'<div class="dc'+(isT?" today":"")+'" onclick="'+clickFn+'"><div class="dc-date">'+lbl+'</div><div class="dc-count">'+g.count+'</div><div class="dc-sub">'+sub+'</div></div>';
+  }).join("");
+}
+function filterDate(dk){
+  document.getElementById("search").value=dk==="TBD"?"":dk;
+  renderPkgs();
+}
+function renderPkgs(){
+  var search=document.getElementById("search").value.toLowerCase();
+  var sort=document.getElementById("sort").value;
+  var el=document.getElementById("pkglist");
+  var todayStr=fmtEtaDate(todayCST());
+  var carrierFilters=new Set(["fedex","ups","usps"]);
+  var keys=Object.keys(pkgs).filter(function(tn){
+    var p=pkgs[tn];
+    var sm;
+    if(filter==="today"){
+      // Match today regardless of year format (2-digit vs 4-digit) or day prefix
+      var peta=(p.eta||"").replace(/^(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s+/,"");
+      // Normalize to M/D/YY
+      var petaNorm=peta.replace(/(\d{1,2}\/\d{1,2}\/)20(\d{2})/,"$1$2");
+      sm=!isSkipped(p.status)&&petaNorm===todayStr;
+    }
+    else if(carrierFilters.has(filter)) sm=(p.carrier||"fedex")===filter;
+    else sm=filter==="all"||p.status===filter;
+    var sr=!search||tn.toLowerCase().includes(search)||(p.eta||"").toLowerCase().includes(search)||(p.status||"").toLowerCase().includes(search)||(p.carrier||"").toLowerCase().includes(search);
+    return sm&&sr;
+  });
+  keys.sort(function(a,b){
+    var pa=pkgs[a],pb=pkgs[b];
+    if(sort==="eta"){
+      var _toSortKey=function(p){
+        // For delivered packages, extract date from status string
+        var s=p.status||"";
+        var e=p.eta||"";
+        if(s==="Delivered"||s.startsWith("Delivered on ")){
+          // Extract numeric date from "Delivered on Friday, 4/10/26 1:05 PM"
+          var dm=s.match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);
+          if(dm){
+            var yr=dm[3].length===2?"20"+dm[3]:dm[3];
+            return yr+"/"+(dm[1]<10?"0":"")+dm[1]+"/"+(dm[2]<10?"0":"")+dm[2]+"_delivered";
+          }
+          // "Delivered" with no date — sort with other delivered
+          return "2000/00/00_delivered";
+        }
+        if(!e||e==="TBD")return "9999/99/99";
+        var clean=e.replace(/^(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s+/,"");
+        var m=clean.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/);
+        if(m){var yr=m[3].length===2?"20"+m[3]:m[3];return yr+"/"+(m[1]<10?"0":"")+m[1]+"/"+(m[2]<10?"0":"")+m[2];}
+        return clean;
+      };
+      var da=_toSortKey(pa),db=_toSortKey(pb);
+      if(da!==db)return da<db?-1:1;
+      var wa=pa.win||"",wb=pb.win||"";return wa<wb?-1:wa>wb?1:0;
+    }
+    if(sort==="status")return(pa.status||"").localeCompare(pb.status||"");
+    return a.localeCompare(b);
+  });
+  if(!keys.length){el.innerHTML='<div style="padding:1rem 0;font-size:13px;color:#aaa">No packages match.</div>';return}
+  // Clear stale results for packages no longer in view
+  el.innerHTML=keys.map(function(tn){
+    var p=pkgs[tn];
+    var s=p.status||"Unknown";
+    var cls=(s==="Delivered"||s.startsWith("Delivered on "))?"bd":s==="On the way"||s==="Out for delivery"?"bo":s==="Cancelled"||s==="Not found"?"bc":"bu";
+    var carrier=p.carrier||"fedex";
+    var cbCls=carrier==="ups"?"cb-ups":carrier==="usps"?"cb-usps":"cb-fedex";
+    var cbLbl=carrier==="ups"?"UPS":carrier==="usps"?"USPS":"FedEx";
+    // For "Delivered on [date]" status: show "Delivered" in badge, date in ETA col
+    var displayStatus=s;
+    var deliveryDate="";
+    if(s.startsWith("Delivered on ")){
+      displayStatus="Delivered";
+      deliveryDate=s.slice(13); // everything after "Delivered on "
+    }
+    var etaStr="";
+    if(deliveryDate){
+      etaStr='<span style="color:var(--text);font-size:11px">'+deliveryDate+'</span>';
+    }else if(p.eta){
+      etaStr=p.eta;
+      if(p.win)etaStr+=" "+p.win;
+    }else if(p.status==="Label created"||p.status==="Unknown"){
+      etaStr='<span style="color:#ccc">—</span>';
+    }
+    var updStr="";
+    if(p.checked){
+      var d=new Date(p.checked);
+      var mo=d.getMonth()+1,dy=d.getDate(),yr=String(d.getFullYear()).slice(2);
+      var hr=d.getHours(),min=d.getMinutes(),ampm=hr>=12?"PM":"AM";
+      hr=hr%12||12;
+      min=(min<10?"0":"")+min;
+      if(s==="Unknown")
+        updStr='<span style="color:var(--red)" title="Check failed">'+mo+"/"+dy+"/"+yr+" "+hr+":"+min+ampm+' &#9888;</span>';
+      else
+        updStr=mo+"/"+dy+"/"+yr+" "+hr+":"+min+ampm;
+    }else{
+      updStr='<span style="color:var(--text3)">never</span>';
+    }
+    var trackLink=carrier==="ups"?"https://www.ups.com/track?tracknum="+tn:carrier==="usps"?"https://tools.usps.com/go/TrackConfirmAction?tLabels="+tn:"https://www.fedex.com/fedextrack/?trknbr="+tn.replace(/ /g,"");
+    return'<div class="srow"><span class="del-col"><button onclick="deletePkg(\''+tn+'\',event)" class="pkg-del-btn" title="Remove package">×</button></span><span class="carrier-col"><span class="carrier-badge '+cbCls+'">'+cbLbl+'</span></span><span class="tn"><a href="'+trackLink+'" target="_blank" style="color:inherit;text-decoration:none;border-bottom:1px dotted var(--text3)" title="Open on carrier site">'+tn+'</a></span><span class="badge-col"><span class="badge '+cls+'">'+displayStatus+'</span></span><span class="eta-col">'+etaStr+'</span><span class="shipper-col" title="'+(p.shipper||"")+'">'+(p.shipper?'<span style="font-size:11px;color:var(--text2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block">'+p.shipper+'</span>':'')+'</span><span class="city-col">'+(p.city?'<span style="font-size:11px;color:var(--text2)">'+p.city+'</span>':'')+'</span><span class="updated-col" style="margin-left:auto">'+updStr+'</span></div>';
+  }).join("");
+  // Re-apply check indicators after re-render
+  Object.keys(_checkResults).forEach(function(tn){
+    _updateRowIndicator(tn, _checkResults[tn]);
+  });
+}
+function updateMetrics(){
+  var vals=Object.values(pkgs);
+  document.getElementById("m-total").textContent=vals.length;
+  document.getElementById("m-del").textContent=vals.filter(function(p){return p.status==="Delivered"}).length;
+  document.getElementById("m-transit").textContent=vals.filter(function(p){return!isSkipped(p.status)}).length;
+  document.getElementById("m-chg").textContent=changeCount;
+  var fedexC=vals.filter(function(p){return(p.carrier||"fedex")==="fedex"}).length;
+  var upsC=vals.filter(function(p){return p.carrier==="ups"}).length;
+  var uspsC=vals.filter(function(p){return p.carrier==="usps"}).length;
+  var mc=document.getElementById("m-carriers");
+  if(mc){
+    mc.innerHTML=(fedexC?'<span class="carrier-badge cb-fedex" style="font-size:11px;padding:2px 6px">FedEx '+fedexC+'</span>':"")
+               +(upsC?'<span class="carrier-badge cb-ups" style="font-size:11px;padding:2px 6px;margin-left:2px">UPS '+upsC+'</span>':"")
+               +(uspsC?'<span class="carrier-badge cb-usps" style="font-size:11px;padding:2px 6px;margin-left:2px">USPS '+uspsC+'</span>':"");
+  }
+}
+var _carrierCycle=["all","fedex","ups","usps"];
+var _carrierCycleIdx=0;
+function cycleCarrierFilter(){
+  _carrierCycleIdx=(_carrierCycleIdx+1)%_carrierCycle.length;
+  var f=_carrierCycle[_carrierCycleIdx];
+  var pill=document.querySelector(".pill[data-filter='"+f+"']");
+  if(pill)setFilter(f,pill);
+}
+function updateScope(){
+  var total=Object.keys(pkgs).length;
+  var toCheck=Object.values(pkgs).filter(function(p){return!isSkipped(p.status)}).length;
+  var skipped=total-toCheck;
+  var el=document.getElementById("chk-scope");
+  if(!total){el.textContent="No packages loaded.";return}
+  el.textContent=toCheck+" package"+(toCheck!==1?"s":"")+" will be checked"+(skipped>0?" ("+skipped+" delivered skipped)":"")+".";
+}
+
+// ── LOG ───────────────────────────────────────────────────────────
+var _fullLog=[];  // stores all log entries for download/diagnosis
+
+function log(msg,type){
+  // Suppress consecutive duplicate messages (e.g. repeated ping messages)
+  if(_fullLog.length>0&&_fullLog[_fullLog.length-1].msg===msg) return;
+  var el=document.getElementById("log");
+  var now=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",second:"2-digit"});
+  var entry={ts:now,msg:msg,type:type||"info"};
+  _fullLog.push(entry);
+  var d=document.createElement("div");
+  d.className="le"+(type==="c"?" lec":type==="e"?" lee":type==="s"?" les":"");
+  d.textContent=now+"  "+msg;
+  var ph=el.querySelector("div[style]");
+  if(ph)el.innerHTML="";
+  el.prepend(d);
+}
+
+function logVerbose(tn,result){
+  // Strip past ETAs before storing — only keep today or future
+  if(result.eta&&result.eta!=="TBD"&&result.eta!=="Will be updated soon"){
+    var etaD=new Date(result.eta);
+    var now=todayCST();now.setHours(0,0,0,0);
+    if(!isNaN(etaD.getTime())&&etaD<now){
+      result.eta="";result.win=""; // clear past ETA
+    }else if(!isNaN(etaD.getTime())){
+      result.eta=fmtEtaWithDay(result.eta); // normalize to "Weekday M/D/YY"
+    }
+  }
+  // Clear ALL placeholder/non-real ETAs
+  // Clear any placeholder ETAs from server response
+  if(result.eta){var _el=result.eta.toLowerCase().trim();
+    if(_el.includes("updated soon")||_el.includes("will be")||_el==="tbd"||_el==="n/a"||_el==="pending")result.eta="";}
+  if(result.win){var _wl=result.win.toLowerCase().trim();
+    if(_wl.includes("updated soon")||_wl.includes("will be")||_wl==="tbd")result.win="";}
+  if((result.status==="Label created")&&result.eta){
+    // Only clear if ETA is in the past (it's just the label date)
+    var etaChk=new Date(result.eta.replace(/^(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s+/,""));
+    var nowChk=todayCST();nowChk.setHours(0,0,0,0);
+    if(!isNaN(etaChk.getTime())&&etaChk<=nowChk){result.eta="";result.win="";}
+  }
+  var proxy=result.proxy_used||"direct";
+  var attempts=result.attempts||1;
+  var elapsed=result.elapsed||0;
+  var carrier=(result.carrier||"fedex").toUpperCase();
+  if(result.error){
+    log("["+carrier+"] "+tn+" | proxy="+proxy+" | attempts="+attempts+" | "+elapsed+"ms | ERR: "+result.error,"e");
+  }else if(!result.status){
+    log("["+carrier+"] "+tn+" | proxy="+proxy+" | attempts="+attempts+" | "+elapsed+"ms | status=NONE (page loaded but no status found)","e");
+  }else{
+    var eta=result.eta?(" | eta="+result.eta+(result.win?" "+result.win:"")):"";
+    log("["+carrier+"] "+tn+" | proxy="+proxy+" | attempts="+attempts+" | "+elapsed+"ms | "+result.status+eta,"s");
+  }
+}
+
+function copyForClaude(){
+  var btn=document.getElementById("copy-claude-btn");
+  var lines=["=== zxcv Package Tracker Debug Log ===","Version: "+VERSION];
+  lines.push("Time: "+new Date().toISOString());
+  lines.push("Packages: "+Object.keys(pkgs).length+" | Proxies: "+proxies.length);
+  lines.push("");
+  lines.push("--- RECENT LOG (last 60 entries) ---");
+  _fullLog.slice(-60).slice().reverse().forEach(function(e){
+    lines.push("["+e.ts+"] ["+e.type.toUpperCase()+"] "+e.msg);
+  });
+  lines.push("");
+  lines.push("--- PACKAGE STATES ---");
+  Object.entries(pkgs).forEach(function(kv){
+    var p=kv[1];
+    lines.push(kv[0]+" | "+p.carrier+" | "+p.status+" | eta="+p.eta+" | lastError="+p.lastError);
+  });
+  // Include last diagnosis if available
+  var diagBox=document.getElementById("claude-diagnosis");
+  if(diagBox&&diagBox.style.display!=="none"&&diagBox.textContent.trim()){
+    lines.push("");
+    lines.push("--- LAST DIAGNOSIS ---");
+    lines.push(diagBox.textContent.trim());
+  }
+  var text=lines.join("\n");
+  navigator.clipboard.writeText(text).then(function(){
+    btn.textContent="✓ Copied!";
+    setTimeout(function(){btn.textContent="📋 Copy for Claude";},2000);
+  }).catch(function(){
+    // Fallback for file:// where clipboard API may be blocked
+    var ta=document.createElement("textarea");
+    ta.value=text;
+    ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");btn.textContent="✓ Copied!";}
+    catch(e){btn.textContent="✗ Failed — use Download";}
+    document.body.removeChild(ta);
+    setTimeout(function(){btn.textContent="📋 Copy for Claude";},2000);
+  });
+}
+function downloadLog(){
+  var lines=["zxcv Package Tracker — Debug Log"];
+  lines.push("Generated: "+new Date().toISOString());
+  lines.push("Packages: "+Object.keys(pkgs).length+" | Proxies: "+proxies.length);
+  lines.push("User agent: "+navigator.userAgent);
+  lines.push("=".repeat(60));
+  lines.push("");
+  _fullLog.slice().reverse().forEach(function(e){
+    lines.push("["+e.ts+"] ["+e.type.toUpperCase()+"] "+e.msg);
+  });
+  lines.push("");
+  lines.push("=".repeat(60));
+  lines.push("PACKAGE STATES:");
+  Object.entries(pkgs).forEach(function(kv){
+    var tn=kv[0],p=kv[1];
+    lines.push(tn+" | "+p.carrier+" | "+p.status+" | eta="+p.eta+" | checked="+p.checked+" | lastError="+p.lastError);
+  });
+  dlText(lines.join("\n"),"zxcv-debug-"+new Date().toISOString().slice(0,19).replace(/:/g,"-")+".txt");
+}
+
+function getApiKey(){
+  return localStorage.getItem("zxcv_claude_key")||"";
+}
+function setApiKey(k){
+  localStorage.setItem("zxcv_claude_key",k);
+}
+
+async function diagnoseWithClaude(){
+  var btn=document.getElementById("diagnose-btn");
+  var box=document.getElementById("claude-diagnosis");
+
+  var apiKey=getApiKey();
+
+  // If no key saved, show inline key input instead of blocked prompt()
+  if(!apiKey){
+    box.innerHTML=
+      '<div style="margin-bottom:8px;font-weight:500">Enter Anthropic API key to use Claude diagnosis</div>'+
+      '<div style="font-size:11px;color:var(--text2);margin-bottom:8px">Get one free at <a href="https://console.anthropic.com" target="_blank" style="color:var(--accent)">console.anthropic.com</a> — saved locally, never sent anywhere except Anthropic.</div>'+
+      '<div style="display:flex;gap:6px">'+
+        '<input id="claude-key-input" type="password" placeholder="sk-ant-..." style="flex:1;padding:6px 10px;border:1px solid var(--border);border-radius:6px;font-family:monospace;font-size:12px;background:var(--input-bg);color:var(--text)"/>'+
+        '<button class="btn sm pri" onclick="saveDiagnoseKey()">Save &amp; Run</button>'+
+        '<button class="btn sm" onclick="document.getElementById(&quot;claude-diagnosis&quot;).style.display=&quot;none&quot;">Cancel</button>'+
+      '</div>';
+    box.style.display="block";
+    setTimeout(function(){var el=document.getElementById("claude-key-input");if(el)el.focus()},100);
+    return;
+  }
+
+  await runDiagnosis(apiKey);
+}
+
+function saveDiagnoseKey(){
+  var el=document.getElementById("claude-key-input");
+  if(!el||!el.value.trim()){return}
+  var key=el.value.trim();
+  setApiKey(key);
+  runDiagnosis(key);
+}
+
+async function runDiagnosis(apiKey){
+  var btn=document.getElementById("diagnose-btn");
+  var box=document.getElementById("claude-diagnosis");
+  btn.textContent="🤖 Diagnosing...";
+  btn.disabled=true;
+  box.style.display="block";
+  box.style.whiteSpace="pre-wrap";
+
+  var lines=[];
+  var out=function(l){lines.push(l);box.textContent=lines.join("\n");};
+
+  // ── Step 1: key format check ────────────────────────────────────
+  var keyPreview=apiKey.slice(0,16)+"..."+apiKey.slice(-4);
+  out("KEY CHECK");
+  out("  Preview: "+keyPreview);
+  out("  Length:  "+apiKey.length+" chars");
+  out("  Prefix:  "+(apiKey.startsWith("sk-ant-")?"sk-ant- ✓":"WRONG PREFIX ✗ (expected sk-ant-...)"));
+  out("");
+
+  // ── Step 2: test key with /v1/models (no tokens used) ──────────
+  out("STEP 1 — Verifying key with GET /v1/models...");
+  try{
+    var mResp=await fetch("https://api.anthropic.com/v1/models",{
+      headers:{
+        "x-api-key":apiKey,
+        "anthropic-version":"2023-06-01",
+        "anthropic-dangerous-direct-browser-access":"true"
+      }
+    });
+    var mText=await mResp.text();
+    out("  HTTP status: "+mResp.status);
+    out("  Response: "+mText.slice(0,200));
+    out("");
+    if(mResp.status!==200){
+      out("✗ Key verification failed. Not proceeding to message call.");
+      out("  If HTTP=401: wrong key. If CORS error: open via http:// not file://");
+      btn.textContent="🤖 Diagnose";btn.disabled=false;return;
+    }
+    out("  ✓ Key is valid");
+    out("");
+  }catch(e){
+    out("  FETCH FAILED: "+e.name+": "+e.message);
+    out("");
+    out("  Most likely cause: CORS block because you opened the file as file://");
+    out("  Fix: serve the file over http instead:");
+    out("    1. In a terminal: python -m http.server 8080");
+    out("    2. Open: http://localhost:8080/zxcv-tracker.html");
+    btn.textContent="🤖 Diagnose";btn.disabled=false;return;
+  }
+
+  // ── Step 3: send diagnosis message ─────────────────────────────
+  out("STEP 2 — Sending diagnosis to Claude...");
+  var logLines=_fullLog.slice(-80).map(function(e){return "["+e.ts+"] ["+e.type+"] "+e.msg}).join("\n");
+  var pkgSummary=Object.entries(pkgs).slice(0,30).map(function(kv){
+    var p=kv[1];return kv[0]+" ("+p.carrier+"): "+p.status+(p.lastError?" [ERR]":"");
+  }).join("\n");
+  var userPrompt="Package tracker (Python+Playwright, FedEx/UPS/USPS). Diagnose failures and give exact fixes.\n\nLOG:\n"+logLines+"\n\nPACKAGES:\n"+pkgSummary;
+
+  try{
+    var resp=await fetch("https://api.anthropic.com/v1/messages",{
+      method:"POST",
+      headers:{
+        "Content-Type":"application/json",
+        "x-api-key":apiKey,
+        "anthropic-version":"2023-06-01",
+        "anthropic-dangerous-direct-browser-access":"true"
+      },
+      body:JSON.stringify({
+        model:"claude-haiku-4-5-20251001",
+        max_tokens:1500,
+        messages:[{role:"user",content:userPrompt}]
+      })
+    });
+    var rawText=await resp.text();
+    out("  HTTP status: "+resp.status);
+
+    var data;
+    try{data=JSON.parse(rawText);}
+    catch(pe){out("  Could not parse JSON. Raw response:\n"+rawText.slice(0,500));btn.textContent="🤖 Diagnose";btn.disabled=false;return;}
+
+    if(data.content&&data.content[0]){
+      // Replace debug output with Claude's answer
+      box.textContent=data.content[0].text;
+    }else if(data.error){
+      out("  API ERROR: "+data.error.type);
+      out("  Message:   "+data.error.message);
+      out("  Full:      "+JSON.stringify(data.error));
+      if(data.error.type==="authentication_error"){
+        localStorage.removeItem("zxcv_claude_key");
+        out("\n  Key cleared — click Diagnose to re-enter.");
+      }
+    }else{
+      out("  Unexpected response: "+rawText.slice(0,400));
+    }
+  }catch(e){
+    out("  FETCH FAILED: "+e.name+": "+e.message);
+  }
+  btn.textContent="🤖 Diagnose";
+  btn.disabled=false;
+}
+
+function clearApiKey(){
+  localStorage.removeItem("zxcv_claude_key");
+  alert("API key cleared.");
+}
+
+function clearLog(){
+  _fullLog=[];
+  document.getElementById("log").innerHTML='<div style="color:#aaa;font-size:13px;padding:4px 0">Log cleared.</div>';
+  document.getElementById("claude-diagnosis").style.display="none";
+}
+
+// ── NOTIFICATIONS ─────────────────────────────────────────────────
+async function reqNotif(){
+  if(!("Notification" in window)){document.getElementById("notif-status").textContent="Not supported.";return}
+  var perm=await Notification.requestPermission();
+  if(perm==="granted"){
+    notifGranted=true;
+    document.getElementById("notif-status").textContent="Enabled.";
+    document.getElementById("notif-btn").textContent="Notifications enabled \u2713";
+    document.getElementById("notif-btn").disabled=true;
+    document.getElementById("notif-banner").classList.remove("show");
+  }else{
+    document.getElementById("notif-status").textContent="Permission denied.";
+  }
+}
+
+// ── SMS ───────────────────────────────────────────────────────────
+function saveSMS(){
+  smsSettings.phone=document.getElementById("sms-phone").value.trim();
+  smsSettings.key=document.getElementById("sms-key").value.trim()||"textbelt";
+  updateSMSStatus();saveStorage();
+  _saveConfig(); // persist to config.ini
+}
+function updateSMSStatus(){
+  var lbl=document.getElementById("sms-status-lbl");
+  var dot=document.getElementById("smsdot");
+  if(smsSettings.phone){
+    lbl.textContent="Configured \u2014 "+smsSettings.phone;
+    lbl.style.color="#2563eb";
+    dot.style.display="";
+  }else{
+    lbl.textContent="Not configured";
+    lbl.style.color="#888";
+    dot.style.display="none";
+  }
+}
+function buildSMSMsg(){
+  var today=todayCST();
+  var transit=Object.values(pkgs).filter(function(p){return!isSkipped(p.status)});
+  if(!transit.length)return null;
+  var byDate={};
+  transit.forEach(function(p){
+    var k=p.eta||"TBD";
+    if(!byDate[k])byDate[k]={count:0,wins:new Set()};
+    byDate[k].count++;
+    if(p.win)byDate[k].wins.add(p.win);
+  });
+  var keys=Object.keys(byDate).sort(function(a,b){
+    if(a==="TBD")return 1;if(b==="TBD")return-1;return new Date(a)-new Date(b);
+  });
+  var msg="Package Summary "+new Date().toLocaleDateString("en-US",{month:"short",day:"numeric"})+"\n";
+  keys.forEach(function(dk){
+    var g=byDate[dk];
+    var dd=dk!=="TBD"?new Date(dk):null;
+    var isT=dd&&sameDay(dd,today);
+    var isTom=dd&&isTomorrow(dd,today);
+    var lbl=isT?"TODAY":isTom?"Tomorrow":dk==="TBD"?"TBD":dk;
+    var wins=Array.from(g.wins);
+    msg+=lbl+": "+g.count+" pkg"+(g.count!==1?"s":"")+(wins.length?" "+wins[0]:"")+("\n");
+  });
+  msg+=Object.values(pkgs).filter(function(p){return p.status==="Delivered"}).length+" delivered, "+transit.length+" in transit";
+  return msg;
+}
+function refreshPreview(){
+  var el=document.getElementById("sms-preview");
+  var msg=buildSMSMsg();
+  el.textContent=msg||"No in-transit packages to report.";
+}
+async function sendSMS(msg){
+  var fb=document.getElementById("sms-feedback");
+  if(!smsSettings.phone){fb.textContent="\u26a0 Enter your phone number first.";return false}
+  fb.textContent="Sending...";
+  fb.style.color="#888";
+
+  // Always use local server if available (proper response + logging)
+  if(useLocal){
+    try{
+      log("SMS: sending to "+smsSettings.phone+" via server...");
+      var res=await fetch(LOCAL+"/send-sms",{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({phone:smsSettings.phone,message:msg,key:smsSettings.key||"textbelt"}),
+        signal:AbortSignal.timeout(20000)
+      });
+      var d=await res.json();
+      if(d.success){
+        log("SMS sent to "+smsSettings.phone+(d.quotaRemaining!==undefined?" (quota: "+d.quotaRemaining+" remaining)":""),"s");
+        fb.textContent="✓ Sent! Quota remaining: "+(d.quotaRemaining!==undefined?d.quotaRemaining:"?");
+        fb.style.color="#22c55e";
+        return true;
+      }else{
+        log("SMS failed: "+JSON.stringify(d.error||d),"e");
+        fb.textContent="✗ Failed: "+(d.error||JSON.stringify(d));
+        fb.style.color="#ef4444";
+        return false;
+      }
+    }catch(e){
+      log("SMS server error: "+e.message,"e");
+      fb.textContent="✗ Server error: "+e.message;
+      fb.style.color="#ef4444";
+      return false;
+    }
+  }
+
+  // Send via no-cors — browser can't read the response but the request goes through.
+  // This is intentional: TextBelt doesn't set CORS headers so reading the response
+  // always fails even when the SMS was sent successfully.
+  try{
+    var params=new URLSearchParams();
+    params.append("phone",smsSettings.phone);
+    params.append("message",msg);
+    params.append("key",smsSettings.key||"textbelt");
+    await fetch("https://textbelt.com/text",{
+      method:"POST",
+      mode:"no-cors",
+      body:params
+    });
+    // If we get here without throwing, the request was sent
+    fb.textContent="\u2713 Sent at "+new Date().toLocaleTimeString()+" — check your phone to confirm.";
+    fb.style.color="#1D9E75";
+    log("SMS sent to "+smsSettings.phone,"s");
+    return true;
+  }catch(err){
+    fb.textContent="\u2717 Could not reach TextBelt: "+err.message;
+    fb.style.color="#a32d2d";
+    log("SMS error: "+err.message,"e");
+    return false;
+  }
+}
+
+function handleSMSResult(data,fb){
+  if(data.success){
+    var quota=data.quotaRemaining!=null?" ("+data.quotaRemaining+" credits remaining)":"";
+    fb.textContent="\u2713 Sent at "+new Date().toLocaleTimeString()+quota;
+    fb.style.color="#1D9E75";
+    log("SMS sent to "+smsSettings.phone,"s");
+    return true;
+  }else{
+    var errMsg=data.error||"unknown error";
+    var hint="";
+    if(errMsg.includes("quota")||errMsg.includes("limit")) hint=" \u2014 Out of credits. Buy more at textbelt.com";
+    else if(errMsg.includes("invalid")||errMsg.includes("phone")) hint=" \u2014 Check number format: +16125551234";
+    else if(errMsg.includes("key")) hint=" \u2014 Invalid API key";
+    fb.textContent="\u2717 "+errMsg+hint;
+    fb.style.color="#a32d2d";
+    log("SMS failed: "+errMsg,"e");
+    return false;
+  }
+}
+async function sendTestSMS(){await sendSMS("zxcv Package Tracker connected! Morning summaries arrive here at 8:30 AM CST.")}
+async function sendSMSNow(){refreshPreview();var msg=buildSMSMsg();if(!msg){document.getElementById("sms-feedback").textContent="No in-transit packages.";return}await sendSMS(msg)}
+
+// ── SCHEDULE ──────────────────────────────────────────────────────
+// ── DISCORD ───────────────────────────────────────────────────────
+function saveDiscord(){
+  var wh=document.getElementById("discord-webhook");
+  var cb=document.getElementById("discord-ofd");
+  discordSettings.webhook=(wh?wh.value.trim():"");
+  discordSettings.ofdAlerts=(cb?cb.checked:true);
+  var dot=document.getElementById("discorddot");
+  var lbl=document.getElementById("discord-status-lbl");
+  if(discordSettings.webhook){
+    if(dot)dot.style.display="";
+    if(lbl)lbl.textContent="Configured";
+  }else{
+    if(dot)dot.style.display="none";
+    if(lbl)lbl.textContent="Not configured";
+  }
+  saveStorage();
+  _saveConfig();
+}
+
+async function sendDiscord(msg, embeds){
+  var fb=document.getElementById("discord-feedback");
+  if(!discordSettings.webhook){if(fb)fb.textContent="⚠ No webhook configured.";return false;}
+  if(fb){fb.textContent="Sending...";fb.style.color="#888";}
+  if(!useLocal){if(fb){fb.textContent="⚠ Local server required for Discord.";fb.style.color="#ef4444";}return false;}
+  try{
+    var body={webhook:discordSettings.webhook,message:msg};
+    if(embeds)body.embeds=embeds;
+    var res=await fetch(LOCAL+"/send-discord",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
+    var d=await res.json();
+    if(d.success){
+      log("Discord notification sent","s");
+      if(fb){fb.textContent="✓ Sent!";fb.style.color="#22c55e";}
+      return true;
+    }else{
+      log("Discord failed: "+d.error,"e");
+      if(fb){fb.textContent="✗ Failed: "+d.error;fb.style.color="#ef4444";}
+      return false;
+    }
+  }catch(e){
+    log("Discord error: "+e.message,"e");
+    if(fb){fb.textContent="✗ Error: "+e.message;fb.style.color="#ef4444";}
+    return false;
+  }
+}
+
+async function sendTestDiscord(){
+  await sendDiscord("✅ zxcv Package Tracker connected! You'll get OFD alerts here when packages are out for delivery.");
+}
+
+async function sendDiscordSummaryNow(){
+  var msg=buildDiscordMsg();
+  if(!msg){var fb=document.getElementById("discord-feedback");if(fb)fb.textContent="No in-transit packages.";return;}
+  await sendDiscord(msg);
+}
+
+function buildDiscordMsg(){
+  var transit=Object.values(pkgs).filter(function(p){return!isSkipped(p.status);});
+  if(!transit.length)return null;
+  var today=todayCST();
+  var byDate={};
+  transit.forEach(function(p){var k=p.eta||"TBD";if(!byDate[k])byDate[k]={count:0,wins:new Set(),status:p.status};byDate[k].count++;if(p.win)byDate[k].wins.add(p.win);});
+  var keys=Object.keys(byDate).sort(function(a,b){if(a==="TBD")return 1;if(b==="TBD")return-1;return new Date(a)-new Date(b);});
+  var lines=["**📦 Package Summary — "+new Date().toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})+"**"];
+  keys.forEach(function(dk){
+    var g=byDate[dk];
+    var dd=dk!=="TBD"?new Date(dk):null;
+    var isT=dd&&sameDay(dd,today);
+    var isTom=dd&&isTomorrow(dd,today);
+    var lbl=isT?"**TODAY**":isTom?"Tomorrow":dk==="TBD"?"TBD":dk;
+    var wins=Array.from(g.wins);
+    var ofd=g.status==="Out for delivery"?" 🚚 Out for delivery":"";
+    lines.push(lbl+": "+g.count+" pkg"+(g.count!==1?"s":"")+(wins.length?" `"+wins[0]+"`":"")+ofd);
+  });
+  return lines.join("\n");
+}
+
+// OFD Discord alert — only fires when ETA changes
+var _ofdLastEta={};
+async function sendOfdDiscordAlert(groupKey, count, eta, win, shipper){
+  if(!discordSettings.webhook||!discordSettings.ofdAlerts)return;
+  var etaKey=groupKey;
+  var prev=_ofdLastEta[etaKey];
+  var current=eta+(win?" "+win:"");
+  // Only send if ETA changed (or first time)
+  if(prev===current)return;
+  _ofdLastEta[etaKey]=current;
+  var now=new Date();
+  var mins=Math.round((new Date(eta.replace(/^(\w+ )/,""))-now)/60000);
+  var timeStr=mins>60?"~"+Math.round(mins/60)+"h away":mins>0?"~"+mins+" min away":"arriving now";
+  var winStr=win?" between `"+win+"`":"";
+  var shipStr=shipper?" from "+shipper:"";
+  var msg="🚚 **"+count+" package"+(count!==1?"s":"")+" out for delivery**"+shipStr+"\nArriving **"+
+    (eta.replace(/^(\w+ )/,"")||eta)+"**"+winStr+" ("+timeStr+")";
+  await sendDiscord(msg);
+}
+
+function scheduleAll(){
+  timers.forEach(clearTimeout);timers=[];
+  function msUntil(h,m){
+    var now=new Date();
+    var cst=new Date(now.toLocaleString("en-US",{timeZone:"America/Chicago"}));
+    var t=new Date(cst);t.setHours(h,m||0,0,0);
+    if(cst>=t)t.setDate(t.getDate()+1);
+    return t-cst;
+  }
+  function sched(h,m,fn){
+    var t=setTimeout(function(){fn();setTimeout(function(){sched(h,m,fn)},1000)},msUntil(h,m));
+    timers.push(t);
+  }
+  sched(8,0,function(){log("8:00 AM scheduled check");checkNow()});
+  sched(8,30,function(){
+    log("8:30 AM SMS summary");
+    if(smsSettings.phone){
+      var msg=buildSMSMsg();
+      if(msg)sendSMS(msg);
+      else log("No in-transit packages, SMS skipped");
+    }else log("SMS not configured, skipped");
+  });
+  sched(23,0,function(){log("11:00 PM scheduled check");checkNow()});
+}
+// ── LIVE OUT-FOR-DELIVERY TRACKING ───────────────────────────────
+// Groups OFD packages by delivery window, polls one rep per group
+// every 20 min until delivered, then rechecks the whole group.
+
+var _ofdInterval = null;
+var _ofdGroups = {}; // windowKey -> {rep, members[], lastCheck}
+var _ofdActive = false;
+
+function ofdWindowKey(tn){
+  var p=pkgs[tn];
+  if(!p)return null;
+  // Group by eta+win. Packages with no win grouped by eta alone.
+  return (p.eta||"nodate")+"|"+(p.win||"nowin");
+}
+
+function buildOfdGroups(){
+  _ofdGroups={};
+  Object.keys(pkgs).forEach(function(tn){
+    var p=pkgs[tn];
+    if(p.status!=="Out for delivery")return;
+    var k=ofdWindowKey(tn);
+    if(!k)return;
+    if(!_ofdGroups[k])_ofdGroups[k]={rep:tn,members:[],lastCheck:0};
+    _ofdGroups[k].members.push(tn);
+  });
+}
+
+function startOfdTracking(){
+  if(_ofdActive)return;
+  buildOfdGroups();
+  var groups=Object.keys(_ofdGroups);
+  if(!groups.length)return;
+  _ofdActive=true;
+  log("🚚 Live tracking started for "+groups.length+" delivery group"+(groups.length!==1?"s":"")+" — checking every 20 min","c");
+  var btn=document.getElementById("ofd-toggle-btn");
+  var lbl=document.getElementById("ofd-status-lbl");
+  if(btn)btn.textContent="⏹ Stop live OFD tracking";
+  if(lbl)lbl.textContent="Active — "+groups.length+" group"+(groups.length!==1?"s":"")+" being monitored every 20 min";
+  if(lbl)lbl.style.color="#22c55e";
+  groups.forEach(function(k){
+    var g=_ofdGroups[k];
+    log("  Group ["+k.replace("|"," ")+"] — "+g.members.length+" package"+(g.members.length!==1?"s":"")+", rep: "+g.rep);
+  });
+  // Show live tracking banner
+  var ub=document.getElementById("update-banner");
+  if(ub){ub.className="update-banner updating";ub.textContent="🚚 Out for delivery — live tracking active (every 20 min)";}
+  ofdTick();
+  _ofdInterval=setInterval(ofdTick, 20*60*1000);
+}
+
+function stopOfdTracking(){
+  if(_ofdInterval)clearInterval(_ofdInterval);
+  _ofdInterval=null;
+  _ofdActive=false;
+  _ofdGroups={};
+  log("Live tracking stopped","c");
+  var btn=document.getElementById("ofd-toggle-btn");
+  var lbl=document.getElementById("ofd-status-lbl");
+  if(btn)btn.textContent="🚚 Start live OFD tracking";
+  if(lbl)lbl.textContent="Inactive";
+  if(lbl)lbl.style.color="#888";
+}
+
+async function ofdTick(){
+  buildOfdGroups(); // refresh groups in case status changed
+  var groups=Object.keys(_ofdGroups);
+  if(!groups.length){
+    log("All OFD packages delivered — stopping live tracking","s");
+    stopOfdTracking();
+    return;
+  }
+  log("🚚 Live check: "+groups.length+" group"+(groups.length!==1?"s":"")+" out for delivery");
+  for(var i=0;i<groups.length;i++){
+    var k=groups[i];
+    var g=_ofdGroups[k];
+    var rep=g.rep;
+    if(!pkgs[rep])continue;
+    log("  Checking rep "+rep+" for group ["+k.replace("|"," ")+"]...");
+    var r=await checkOne(rep,getProxy(),120000);
+    flashRow(rep,!r.error);
+    if(r.changed)changeCount++;
+    renderPkgs();updateMetrics();saveStorage();
+    // Send Discord OFD alert if ETA changed
+    if(!r.error&&pkgs[rep]&&pkgs[rep].status==="Out for delivery"){
+      var _p=pkgs[rep];
+      sendOfdDiscordAlert(k,g.members.length,_p.eta||k.split("|")[0],_p.win||k.split("|")[1]||"",_p.shipper||"");
+    }
+    // If rep is now delivered, recheck ALL members of this group
+    if(pkgs[rep]&&(pkgs[rep].status==="Delivered"||pkgs[rep].status.startsWith("Delivered on"))){
+      log("  ✓ Group ["+k.replace("|"," ")+"] delivered! Rechecking "+g.members.length+" package"+(g.members.length!==1?"s":"")+"...","s");
+      for(var j=0;j<g.members.length;j++){
+        if(g.members[j]===rep)continue; // already checked
+        var mr=await checkOne(g.members[j],getProxy(),120000);
+        flashRow(g.members[j],!mr.error);
+        if(mr.changed)changeCount++;
+        await sleep(500);
+      }
+      delete _ofdGroups[k];
+      renderPkgs();updateMetrics();renderDays();saveStorage();
+    }
+  }
+}
+
+function checkOfdStart(){
+  // Called after every check run — start live tracking if any OFD packages exist
+  var hasOfd=Object.values(pkgs).some(function(p){return p.status==="Out for delivery";});
+  if(hasOfd&&!_ofdActive)startOfdTracking();
+  else if(!hasOfd&&_ofdActive)stopOfdTracking();
+}
+
+function getNext(h,m){
+  var now=new Date();
+  var cst=new Date(now.toLocaleString("en-US",{timeZone:"America/Chicago"}));
+  var t=new Date(cst);t.setHours(h,m||0,0,0);
+  if(cst>=t)t.setDate(t.getDate()+1);
+  var diff=t-cst;
+  var hh=Math.floor(diff/3600000),mm=Math.floor((diff%3600000)/60000);
+  return"In "+hh+"h "+mm+"m";
+}
+function updateCountdowns(){
+  document.getElementById("next-morn").textContent=getNext(8,0);
+  document.getElementById("next-eve").textContent=getNext(23,0);
+}
+
+// ── EXPORT ────────────────────────────────────────────────────────
+function exportCSV(){
+  var rows=[["Tracking Number","Status","ETA","Window","Last Checked","Changes"]];
+  Object.entries(pkgs).forEach(function(e){
+    var tn=e[0],p=e[1];
+    rows.push([tn,p.status,p.eta||"",p.win||"",p.checked||"",(p.hist||[]).length]);
+  });
+  var csv=rows.map(function(r){return r.map(function(c){return'"'+String(c).replace(/"/g,'""')+'"' }).join(",")}).join("\n");
+  dlText(csv,"fedex-export-"+new Date().toISOString().slice(0,10)+".csv");
+}
+function dlText(text,filename){
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([text],{type:"text/plain"}));
+  a.download=filename;a.click();
+}
+
+// ── DATE UTILS ────────────────────────────────────────────────────
+function todayCST(){return new Date(new Date().toLocaleString("en-US",{timeZone:"America/Chicago"}))}
+function fmtEtaDate(d){
+  return (d.getMonth()+1)+"/"+d.getDate()+"/"+String(d.getFullYear()).slice(2);
+}
+var DAY_NAMES=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function fmtEtaWithDay(etaStr){
+  // Normalize any ETA string to "Weekday M/D/YY" format
+  if(!etaStr||etaStr==="TBD"||etaStr==="Will be updated soon")return etaStr;
+  // Already has day prefix like "Saturday 4/11/26"
+  for(var i=0;i<DAY_NAMES.length;i++){
+    if(etaStr.startsWith(DAY_NAMES[i]+" "))return etaStr;
+  }
+  // Parse and add day
+  var d=new Date(etaStr);
+  if(isNaN(d.getTime()))return etaStr;
+  var dateStr=fmtEtaDate(d);
+  return DAY_NAMES[d.getDay()]+" "+dateStr;
+}
+function sameDay(a,b){return a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate()}
+function isTomorrow(d,today){var t=new Date(today);t.setDate(t.getDate()+1);return sameDay(d,t)}
+
+// ── DRAG DROP ─────────────────────────────────────────────────────
+var dz=document.getElementById("dropzone");
+dz.addEventListener("dragover",function(e){e.preventDefault();dz.classList.add("drag")});
+dz.addEventListener("dragleave",function(){dz.classList.remove("drag")});
+dz.addEventListener("drop",function(e){
+  e.preventDefault();dz.classList.remove("drag");
+  if(e.dataTransfer.files[0])handleCSV({target:{files:e.dataTransfer.files}});
+});
+
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+
+// ═══════════════════════════════════════════════════════
+//  CARRIER DETECTION (client-side)
+// ═══════════════════════════════════════════════════════
+function detectCarrierJS(tn) {
+  tn = tn.trim().toUpperCase();
+  if (/^1Z[0-9A-Z]{16}$/.test(tn)) return 'ups';
+  if (/^TBA\d{10,14}$/.test(tn)) return 'amazon';
+  if (/^(EA|EC|CP|RA|RR)\d{9}US$/.test(tn)) return 'usps';
+  if (/^JJD\d{18,22}$/.test(tn)) return 'dhl';
+  if (/^1LS\d{10,20}$/.test(tn)) return 'lasership';
+  if (/^C\d{14}$/.test(tn)) return 'ontrac';
+  var len = tn.length;
+  if (tn.startsWith('96') && len >= 22 && len <= 24) return 'fedex';
+  if (len === 22 && /^\d+$/.test(tn)) return 'fedex';
+  if ([12,15,20].indexOf(len)!==-1 && /^\d+$/.test(tn)) return 'fedex';
+  if (tn.startsWith('9') && len >= 16 && len <= 22 && /^\d+$/.test(tn)) return 'usps';
+  if ([20,26,30,34].indexOf(len)!==-1 && /^\d+$/.test(tn)) return 'usps';
+  if ([10,11].indexOf(len)!==-1 && /^\d+$/.test(tn)) return 'dhl';
+  return 'unknown';
+}
+
+// ═══════════════════════════════════════════════════════
+//  IMAP EMAIL IMPORT
+// ═══════════════════════════════════════════════════════
+var IMAP_HINTS = {
+  gmail: 'Gmail requires an <b>App Password</b>, not your regular Google password. <a href="https://myaccount.google.com/apppasswords" target="_blank" style="color:#4fc3f7">Generate one here</a>. You must have 2-Step Verification enabled first.',
+  outlook: 'Use your regular Outlook/Hotmail password. If you have 2FA enabled, you may need an app password.',
+  yahoo: 'Yahoo requires an <b>App Password</b>. Go to Yahoo Account Info > Security > Generate app password.',
+  icloud: 'iCloud requires an <b>app-specific password</b>. Go to <a href="https://appleid.apple.com" target="_blank" style="color:#4fc3f7">appleid.apple.com</a> > Sign-In and Security > App-Specific Passwords.',
+  aol: 'AOL may require an app password if you have 2-Step Verification enabled.',
+  zoho: 'Use your Zoho password. If 2FA is enabled, generate an app-specific password in Zoho account settings.',
+  custom: 'Enter your IMAP server details in Advanced Options below.',
+};
+
+function imapPresetChanged() {
+  var preset = document.getElementById('imapPreset').value;
+  var hintEl = document.getElementById('imapProviderHint');
+  if (IMAP_HINTS[preset]) {
+    hintEl.innerHTML = IMAP_HINTS[preset];
+    hintEl.style.display = 'block';
+  } else {
+    hintEl.style.display = 'none';
+  }
+  if (preset !== 'custom') {
+    document.getElementById('imapHost').value = '';
+    document.getElementById('imapPort').value = '993';
+    document.getElementById('imapSSL').checked = true;
+  }
+}
+
+function _getImapParams() {
+  return {
+    preset: document.getElementById('imapPreset').value,
+    host: document.getElementById('imapHost').value.trim(),
+    port: parseInt(document.getElementById('imapPort').value) || 993,
+    ssl: document.getElementById('imapSSL').checked,
+    username: document.getElementById('imapUsername').value.trim(),
+    password: document.getElementById('imapPassword').value,
+    folder: document.getElementById('imapFolder').value.trim() || 'INBOX',
+    days_back: parseInt(document.getElementById('imapDaysBack').value) || 30,
+  };
+}
+
+async function testImapConnection() {
+  var statusEl = document.getElementById('imapStatus');
+  var btn = document.getElementById('btnTestImap');
+  var params = _getImapParams();
+  if (!params.username || !params.password) {
+    statusEl.textContent = 'Enter your email and password first.';
+    statusEl.style.color = '#f44336';
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = 'Testing...';
+  statusEl.textContent = 'Connecting...';
+  statusEl.style.color = '#aaa';
+  try {
+    var resp = await fetch(PROXY + '/test-imap', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(params),
+    });
+    var data = await resp.json();
+    if (data.ok) {
+      statusEl.innerHTML = '&#10003; ' + data.message;
+      statusEl.style.color = '#4caf50';
+    } else {
+      statusEl.textContent = data.error || 'Connection failed.';
+      statusEl.style.color = '#f44336';
+      if (data.hint) statusEl.textContent += ' ' + data.hint;
+    }
+  } catch (e) {
+    statusEl.textContent = 'Could not reach the proxy server. Is it running?';
+    statusEl.style.color = '#f44336';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Test Connection';
+  }
+}
+
+var _imapImportResults = [];
+
+function _escHtml(s) {
+  if (!s) return '';
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+async function importFromImap() {
+  var statusEl = document.getElementById('imapStatus');
+  var btn = document.getElementById('btnImportImap');
+  var resultsDiv = document.getElementById('imapResults');
+  var params = _getImapParams();
+  if (!params.username || !params.password) {
+    statusEl.textContent = 'Enter your email and password first.';
+    statusEl.style.color = '#f44336';
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = 'Scanning emails...';
+  statusEl.textContent = 'This may take a minute depending on how many emails you have...';
+  statusEl.style.color = '#aaa';
+  resultsDiv.style.display = 'none';
+  try {
+    var resp = await fetch(PROXY + '/import-imap', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(params),
+    });
+    var data = await resp.json();
+    if (!data.ok) {
+      statusEl.textContent = data.error || 'Import failed.';
+      statusEl.style.color = '#f44336';
+      if (data.hint) statusEl.textContent += ' ' + data.hint;
+      return;
+    }
+    statusEl.textContent = data.message || 'Done.';
+    statusEl.style.color = '#4caf50';
+    _imapImportResults = data.tracking_numbers || [];
+    if (_imapImportResults.length === 0) {
+      resultsDiv.style.display = 'none';
+      statusEl.textContent = data.message || 'No tracking numbers found in your emails.';
+      statusEl.style.color = '#f0c040';
+      return;
+    }
+    var statsEl = document.getElementById('imapResultsStats');
+    var listEl = document.getElementById('imapResultsList');
+    var stats = data.stats || {};
+    statsEl.innerHTML = 'Scanned <b>' + (stats.emails_scanned||0) + '</b> emails &mdash; Found <b>' + (stats.shipping_emails_found||0) + '</b> shipping emails &mdash; <b style="color:#4caf50">' + (stats.tracking_numbers_found||0) + '</b> unique tracking numbers';
+    var h = '';
+    _imapImportResults.forEach(function(item, i) {
+      var exists = !!pkgs[item.tracking_number];
+      var existsTag = exists ? '<span style="color:#f0c040;font-size:.75rem;margin-left:6px">(already on dashboard)</span>' : '';
+      h += '<label style="display:flex;align-items:flex-start;gap:8px;padding:6px 4px;border-bottom:1px solid #222;cursor:pointer">' +
+        '<input type="checkbox" class="imap-result-cb" data-index="' + i + '"' + (!exists ? ' checked' : '') + ' style="margin-top:3px" />' +
+        '<div style="flex:1;min-width:0">' +
+        '<div style="font-size:.9rem;color:#e0e0e0;font-family:monospace;word-break:break-all">' +
+        item.tracking_number +
+        ' <span style="background:#333;color:#4fc3f7;padding:1px 6px;border-radius:4px;font-size:.7rem;margin-left:6px">' + item.carrier.toUpperCase() + '</span>' +
+        existsTag + '</div>' +
+        '<div style="font-size:.78rem;color:#888;margin-top:2px">From: ' + _escHtml(item.source_from) + ' &mdash; "' + _escHtml(item.source_subject) + '"<br/>Date: ' + (item.source_date||'unknown') + '</div>' +
+        '</div></label>';
+    });
+    listEl.innerHTML = h;
+    resultsDiv.style.display = 'block';
+  } catch (e) {
+    statusEl.textContent = 'Could not reach the proxy server. Is it running?';
+    statusEl.style.color = '#f44336';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Import from Email';
+  }
+}
+
+function imapSelectAll() { document.querySelectorAll('.imap-result-cb').forEach(function(cb){cb.checked=true}); }
+function imapDeselectAll() { document.querySelectorAll('.imap-result-cb').forEach(function(cb){cb.checked=false}); }
+
+function imapAddSelected() {
+  var checkboxes = document.querySelectorAll('.imap-result-cb');
+  var added = 0, skipped = 0;
+  checkboxes.forEach(function(cb) {
+    if (!cb.checked) return;
+    var idx = parseInt(cb.dataset.index);
+    var item = _imapImportResults[idx];
+    if (!item) return;
+    var tn = item.tracking_number;
+    if (pkgs[tn]) { skipped++; return; }
+    pkgs[tn] = {
+      trackingNumber: tn,
+      carrier: item.carrier || detectCarrierJS(tn),
+      label: item.source_subject ? item.source_subject.substring(0, 60) : '',
+      status: 'Unknown',
+      lastChecked: null,
+      events: [],
+      addedAt: new Date().toISOString(),
+      source: 'imap-import',
+      sourceFrom: item.source_from || '',
+      sourceDate: item.source_date || '',
+    };
+    added++;
+  });
+  saveStorage();
+  renderPkgs();
+  var statusEl = document.getElementById('imapStatus');
+  statusEl.textContent = 'Added ' + added + ' tracking number(s) to dashboard.' + (skipped ? ' ' + skipped + ' already existed.' : '');
+  statusEl.style.color = added > 0 ? '#4caf50' : '#f0c040';
+  if (added > 0) imapRefreshList();
+}
+
+function imapRefreshList() {
+  var listEl = document.getElementById('imapResultsList');
+  var h = '';
+  _imapImportResults.forEach(function(item, i) {
+    var exists = !!pkgs[item.tracking_number];
+    h += '<label style="display:flex;align-items:flex-start;gap:8px;padding:6px 4px;border-bottom:1px solid #222;cursor:pointer">' +
+      '<input type="checkbox" class="imap-result-cb" data-index="' + i + '"' + (!exists ? ' checked' : '') + ' style="margin-top:3px" />' +
+      '<div style="flex:1;min-width:0">' +
+      '<div style="font-size:.9rem;color:#e0e0e0;font-family:monospace;word-break:break-all">' +
+      item.tracking_number +
+      ' <span style="background:#333;color:#4fc3f7;padding:1px 6px;border-radius:4px;font-size:.7rem;margin-left:6px">' + item.carrier.toUpperCase() + '</span>' +
+      (exists ? '<span style="color:#4caf50;font-size:.75rem;margin-left:6px">(added!)</span>' : '') + '</div>' +
+      '<div style="font-size:.78rem;color:#888;margin-top:2px">From: ' + _escHtml(item.source_from) + ' &mdash; "' + _escHtml(item.source_subject) + '"<br/>Date: ' + (item.source_date||'unknown') + '</div>' +
+      '</div></label>';
+  });
+  listEl.innerHTML = h;
+}
+
+// ═══════════════════════════════════════════════════════
+//  BATCH IMPORT
+// ═══════════════════════════════════════════════════════
+var _batchParsed = [];
+
+function batchParseInput(raw) {
+  // Split on newlines, commas, semicolons, tabs, and multiple spaces
+  var tokens = raw.split(/[\n\r,;\t]+/).flatMap(function(chunk) {
+    return chunk.trim().split(/\s+/);
+  }).map(function(t) { return t.trim().replace(/[^a-zA-Z0-9]/g, ''); })
+    .filter(function(t) { return t.length >= 8; });
+  // Deduplicate within the input
+  var seen = {};
+  var unique = [];
+  tokens.forEach(function(t) {
+    var upper = t.toUpperCase();
+    if (!seen[upper]) { seen[upper] = true; unique.push(t); }
+  });
+  return unique;
+}
+
+function batchPreview() {
+  var raw = document.getElementById('manual').value.trim();
+  var previewDiv = document.getElementById('batch-preview');
+  var statsEl = document.getElementById('batch-stats');
+  var listEl = document.getElementById('batch-list');
+  var feedback = document.getElementById('batch-feedback');
+  feedback.textContent = '';
+
+  if (!raw) {
+    previewDiv.style.display = 'none';
+    return;
+  }
+
+  var tokens = batchParseInput(raw);
+  if (!tokens.length) {
+    statsEl.innerHTML = '<span style="color:var(--amber)">No valid tracking numbers found. Numbers must be at least 8 characters.</span>';
+    listEl.innerHTML = '';
+    previewDiv.style.display = 'block';
+    return;
+  }
+
+  _batchParsed = tokens.map(function(tn) {
+    var carrier = detectCarrier(tn);
+    var exists = !!pkgs[tn];
+    return { tn: tn, carrier: carrier, exists: exists };
+  });
+
+  var newCount = _batchParsed.filter(function(r) { return !r.exists; }).length;
+  var dupCount = _batchParsed.filter(function(r) { return r.exists; }).length;
+  var byCarrier = {};
+  _batchParsed.forEach(function(r) {
+    byCarrier[r.carrier] = (byCarrier[r.carrier] || 0) + 1;
+  });
+  var carrierParts = Object.entries(byCarrier).map(function(kv) {
+    var c = kv[0], n = kv[1];
+    var cls = c === 'ups' ? 'cb-ups' : c === 'usps' ? 'cb-usps' : 'cb-fedex';
+    var lbl = c === 'ups' ? 'UPS' : c === 'usps' ? 'USPS' : 'FedEx';
+    return '<span class="carrier-badge ' + cls + '" style="font-size:11px;padding:2px 6px">' + lbl + ' ' + n + '</span>';
+  }).join(' ');
+
+  statsEl.innerHTML = 'Found <b>' + _batchParsed.length + '</b> tracking number' + (_batchParsed.length !== 1 ? 's' : '') +
+    ' &mdash; <b style="color:var(--green)">' + newCount + ' new</b>' +
+    (dupCount ? ', <span style="color:var(--amber)">' + dupCount + ' already on dashboard</span>' : '') +
+    '<div style="margin-top:6px">' + carrierParts + '</div>';
+
+  var h = '<div style="display:flex;align-items:center;padding:6px 12px;border-bottom:1px solid var(--border);font-size:11px;color:var(--text3);font-weight:600;text-transform:uppercase;letter-spacing:.04em;background:var(--card2)">' +
+    '<span style="flex:0 0 30px"></span>' +
+    '<span style="flex:0 0 50px">Carrier</span>' +
+    '<span style="flex:1">Tracking Number</span>' +
+    '<span style="flex:0 0 80px;text-align:right">Status</span>' +
+    '</div>';
+
+  _batchParsed.forEach(function(item, i) {
+    var cbCls = item.carrier === 'ups' ? 'cb-ups' : item.carrier === 'usps' ? 'cb-usps' : 'cb-fedex';
+    var cbLbl = item.carrier === 'ups' ? 'UPS' : item.carrier === 'usps' ? 'USPS' : 'FedEx';
+    var statusTag = item.exists
+      ? '<span style="color:var(--amber);font-size:11px">duplicate</span>'
+      : '<span style="color:var(--green);font-size:11px">new</span>';
+
+    h += '<label style="display:flex;align-items:center;padding:7px 12px;border-bottom:1px solid var(--border);cursor:pointer;gap:4px"' +
+      ' onmouseenter="this.style.background=\'var(--card2)\'" onmouseleave="this.style.background=\'transparent\'">' +
+      '<span style="flex:0 0 30px"><input type="checkbox" class="batch-cb" data-index="' + i + '"' + (!item.exists ? ' checked' : '') + ' /></span>' +
+      '<span style="flex:0 0 50px"><span class="carrier-badge ' + cbCls + '">' + cbLbl + '</span></span>' +
+      '<span style="flex:1;font-family:monospace;font-size:12px;color:var(--text)">' + item.tn + '</span>' +
+      '<span style="flex:0 0 80px;text-align:right">' + statusTag + '</span>' +
+      '</label>';
+  });
+
+  listEl.innerHTML = h;
+  previewDiv.style.display = 'block';
+}
+
+function batchSelectAll() {
+  document.querySelectorAll('.batch-cb').forEach(function(cb) { cb.checked = true; });
+}
+function batchDeselectAll() {
+  document.querySelectorAll('.batch-cb').forEach(function(cb) { cb.checked = false; });
+}
+
+function batchAddSelected() {
+  var checkboxes = document.querySelectorAll('.batch-cb');
+  var added = 0, skipped = 0;
+  checkboxes.forEach(function(cb) {
+    if (!cb.checked) return;
+    var idx = parseInt(cb.dataset.index);
+    var item = _batchParsed[idx];
+    if (!item) return;
+    var tn = item.tn;
+    if (pkgs[tn]) { skipped++; return; }
+    pkgs[tn] = {
+      status: 'Unknown', eta: '', win: '', hist: [],
+      checked: null, lastError: false, errs: [],
+      carrier: item.carrier
+    };
+    added++;
+  });
+  saveStorage();
+  updateMetrics(); renderDays(); renderPkgs(); updateScope();
+  var feedback = document.getElementById('batch-feedback');
+  feedback.style.color = added > 0 ? 'var(--green)' : 'var(--amber)';
+  feedback.textContent = added + ' added' + (skipped ? ', ' + skipped + ' skipped (duplicates)' : '');
+  log('Batch import: +' + added + ' new' + (skipped ? ', ' + skipped + ' duplicates skipped' : ''), 's');
+
+  // Refresh the preview to update status tags
+  if (added > 0) {
+    _batchParsed.forEach(function(item) { item.exists = !!pkgs[item.tn]; });
+    var listEl = document.getElementById('batch-list');
+    var h = '<div style="display:flex;align-items:center;padding:6px 12px;border-bottom:1px solid var(--border);font-size:11px;color:var(--text3);font-weight:600;text-transform:uppercase;letter-spacing:.04em;background:var(--card2)">' +
+      '<span style="flex:0 0 30px"></span>' +
+      '<span style="flex:0 0 50px">Carrier</span>' +
+      '<span style="flex:1">Tracking Number</span>' +
+      '<span style="flex:0 0 80px;text-align:right">Status</span>' +
+      '</div>';
+    _batchParsed.forEach(function(item, i) {
+      var cbCls = item.carrier === 'ups' ? 'cb-ups' : item.carrier === 'usps' ? 'cb-usps' : 'cb-fedex';
+      var cbLbl = item.carrier === 'ups' ? 'UPS' : item.carrier === 'usps' ? 'USPS' : 'FedEx';
+      var statusTag = item.exists
+        ? '<span style="color:var(--green);font-size:11px">added!</span>'
+        : '<span style="color:var(--green);font-size:11px">new</span>';
+      h += '<label style="display:flex;align-items:center;padding:7px 12px;border-bottom:1px solid var(--border);cursor:pointer;gap:4px">' +
+        '<span style="flex:0 0 30px"><input type="checkbox" class="batch-cb" data-index="' + i + '" /></span>' +
+        '<span style="flex:0 0 50px"><span class="carrier-badge ' + cbCls + '">' + cbLbl + '</span></span>' +
+        '<span style="flex:1;font-family:monospace;font-size:12px;color:var(--text)">' + item.tn + '</span>' +
+        '<span style="flex:0 0 80px;text-align:right">' + statusTag + '</span>' +
+        '</label>';
+    });
+    listEl.innerHTML = h;
+  }
+}
+
+</script>
+</body>
+</html>
